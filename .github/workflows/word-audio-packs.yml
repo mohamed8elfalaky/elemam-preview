@@ -10,6 +10,8 @@ jobs:
   packs:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Fetch the source list and the archive
         run: |
           set -euo pipefail
