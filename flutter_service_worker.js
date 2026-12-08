@@ -31,7 +31,6 @@ const PRECACHE = [
 "favicon.png",
 "flutter.js",
 "flutter_bootstrap.js",
-"flutter_service_worker.js",
 "icons/Icon-192.png",
 "icons/Icon-512.png",
 "icons/Icon-maskable-192.png",
@@ -92,6 +91,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (req.headers.has('range') || url.pathname.endsWith('.mp3')) return;
+  if (url.pathname.endsWith('/flutter_service_worker.js')) return;
 
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
