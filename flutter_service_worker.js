@@ -1,6 +1,6 @@
 'use strict';
 // elemam preview service worker. Generated at deploy time; do not edit by hand.
-const BUILD = "7e9751e";
+const BUILD = "4c2016a";
 const CACHE = 'elemam-shell-' + BUILD;
 const PRECACHE = [
 "assets/AssetManifest.bin",
@@ -28,9 +28,14 @@ const PRECACHE = [
 "canvaskit/canvaskit.wasm",
 "canvaskit/chromium/canvaskit.js",
 "canvaskit/chromium/canvaskit.wasm",
+"favicon.png",
 "flutter.js",
 "flutter_bootstrap.js",
 "flutter_service_worker.js",
+"icons/Icon-192.png",
+"icons/Icon-512.png",
+"icons/Icon-maskable-192.png",
+"icons/Icon-maskable-512.png",
 "index.html",
 "main.dart.js",
 "manifest.json",
