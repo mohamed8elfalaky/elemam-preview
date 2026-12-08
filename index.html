@@ -60,11 +60,11 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
-<div style="position:fixed;left:6px;bottom:4px;z-index:2147483647;font:11px/1.4 monospace;color:#E7BF6E;background:rgba(4,38,24,.75);padding:2px 6px;border-radius:6px;pointer-events:none">build 4240f14 02:22</div>
+<!-- Cache-proofing -->
 <script>
-// Cache-proofing: drop any service worker and cached bundles left by older builds.
 if ('serviceWorker' in navigator) { navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }); }
 if (window.caches) { caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }); }
 </script>
+<div style="position:fixed;left:6px;bottom:4px;z-index:2147483647;font:11px/1.4 monospace;color:#E7BF6E;background:rgba(4,38,24,.75);padding:2px 6px;border-radius:6px;pointer-events:none">build 3d660e9 02:26</div>
 </body>
 </html>
