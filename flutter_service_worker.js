@@ -1,6 +1,6 @@
 'use strict';
 // elemam preview service worker. Generated at deploy time; do not edit by hand.
-const BUILD = "a52ea63";
+const BUILD = "34dfcce";
 const CACHE = 'elemam-shell-' + BUILD;
 const PRECACHE = [
 "assets/AssetManifest.bin",
@@ -13,6 +13,14 @@ const PRECACHE = [
 "assets/assets/brand/mosque.png",
 "assets/assets/brand/sadaqa_circle.png",
 "assets/assets/fonts/AmiriQuran-Regular.ttf",
+"assets/assets/hadith/collections/abudawud.json",
+"assets/assets/hadith/collections/bukhari.json",
+"assets/assets/hadith/collections/ibnmajah.json",
+"assets/assets/hadith/collections/malik.json",
+"assets/assets/hadith/collections/muslim.json",
+"assets/assets/hadith/collections/nasai.json",
+"assets/assets/hadith/collections/tirmidhi.json",
+"assets/assets/hadith/topics.json",
 "assets/assets/library/bukhari_chapters.json",
 "assets/assets/quran/quran-uthmani.json",
 "assets/assets/reciters/reciters-ui.json",
