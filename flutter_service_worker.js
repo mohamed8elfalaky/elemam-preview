@@ -36,6 +36,13 @@ const PRECACHE = [
 "manifest.json",
 "robots.txt"
 ];
+const CROSS = [
+"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/canvaskit.js",
+"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/canvaskit.wasm",
+"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/chromium/canvaskit.js",
+"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/chromium/canvaskit.wasm"
+];
+const CDN = "https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419";
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -45,6 +52,12 @@ self.addEventListener('install', (event) => {
         const res = await fetch(new Request(url, {cache: 'reload'}));
         if (res && res.ok) await cache.put(url, res.clone());
       } catch (e) { /* keep installing; a missing file must not block offline for the rest */ }
+    }));
+    await Promise.all(CROSS.map(async (url) => {
+      try {
+        const res = await fetch(url, {mode: 'no-cors', cache: 'reload'});
+        if (res) await cache.put(url, res.clone());
+      } catch (e) { /* offline install: the local copy still covers the boot */ }
     }));
     await self.skipWaiting();
   })());
@@ -62,7 +75,17 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) {
+    if (CDN && req.url.indexOf(CDN) === 0) {
+      event.respondWith((async () => {
+        const cache = await caches.open(CACHE);
+        const hit = await cache.match(req.url);
+        if (hit) return hit;
+        try { return await fetch(req); } catch (e) { return Response.error(); }
+      })());
+    }
+    return;
+  }
   if (req.headers.has('range') || url.pathname.endsWith('.mp3')) return;
 
   if (req.mode === 'navigate') {
