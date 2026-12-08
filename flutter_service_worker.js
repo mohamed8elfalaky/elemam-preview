@@ -13,13 +13,6 @@ const PRECACHE = [
 "assets/assets/brand/mosque.png",
 "assets/assets/brand/sadaqa_circle.png",
 "assets/assets/fonts/AmiriQuran-Regular.ttf",
-"assets/assets/hadith/collections/abudawud.json",
-"assets/assets/hadith/collections/bukhari.json",
-"assets/assets/hadith/collections/ibnmajah.json",
-"assets/assets/hadith/collections/malik.json",
-"assets/assets/hadith/collections/muslim.json",
-"assets/assets/hadith/collections/nasai.json",
-"assets/assets/hadith/collections/tirmidhi.json",
 "assets/assets/hadith/topics.json",
 "assets/assets/library/bukhari_chapters.json",
 "assets/assets/quran/quran-uthmani.json",
@@ -39,6 +32,7 @@ const PRECACHE = [
 "favicon.png",
 "flutter.js",
 "flutter_bootstrap.js",
+"flutter_service_worker.js",
 "icons/Icon-192.png",
 "icons/Icon-512.png",
 "icons/Icon-maskable-192.png",
@@ -99,7 +93,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (req.headers.has('range') || url.pathname.endsWith('.mp3')) return;
-  if (url.pathname.endsWith('/flutter_service_worker.js')) return;
 
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
