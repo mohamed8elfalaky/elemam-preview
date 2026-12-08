@@ -1,6 +1,6 @@
 'use strict';
 // elemam preview service worker. Generated at deploy time; do not edit by hand.
-const BUILD = "eec8198";
+const BUILD = "6dc66f9";
 const CACHE = 'elemam-shell-' + BUILD;
 const PRECACHE = [
 "assets/AssetManifest.bin",
