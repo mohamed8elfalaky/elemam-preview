@@ -3,7 +3,6 @@
 const BUILD = "7e9751e";
 const CACHE = 'elemam-shell-' + BUILD;
 const PRECACHE = [
-".last_build_id",
 "assets/AssetManifest.bin",
 "assets/AssetManifest.bin.json",
 "assets/FontManifest.json",
@@ -28,12 +27,6 @@ const PRECACHE = [
 "canvaskit/canvaskit.wasm",
 "canvaskit/chromium/canvaskit.js",
 "canvaskit/chromium/canvaskit.wasm",
-"canvaskit/skwasm.js",
-"canvaskit/skwasm.wasm",
-"canvaskit/skwasm_heavy.js",
-"canvaskit/skwasm_heavy.wasm",
-"canvaskit/wimp.js",
-"canvaskit/wimp.wasm",
 "flutter.js",
 "flutter_bootstrap.js",
 "flutter_service_worker.js",
