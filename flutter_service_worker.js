@@ -18,6 +18,7 @@ const PRECACHE = [
 "assets/assets/reciters/reciters-ui.json",
 "assets/assets/reciters/reciters.json",
 "assets/fonts/MaterialIcons-Regular.otf",
+"assets/fonts/fallback/Roboto-Regular.ttf",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
 "assets/packages/flutter_local_notifications_web/web/notifications_service_worker.js",
 "assets/packages/material_ui/shaders/ink_sparkle.frag",

@@ -36552,7 +36552,7 @@ $iX6:1}
 A.aXu.prototype={
 $1(a){var s=A.e2().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:7}
 A.Sg.prototype={
 l(){if(this.b)return
