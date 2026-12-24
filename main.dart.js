@@ -64531,7 +64531,7 @@ A.a0h.prototype={
 B(a){return A.aAU(new A.ayO(this))}}
 A.ayO.prototype={
 $2(a,b){var s=null,r=b.b,q=r*0.37749120750293086,p=r*0.03,o=this.a,n=r*0.055,m=r*0.014,l=t.p
-return A.cx(A.hF(B.cr,A.b([A.bgV(0,A.Br("assets/brand/header_band.png",B.dB,B.o5,s,s)),A.xo(s,A.Br("assets/brand/imam_logo.png",B.aa,B.o4,s,s),s,s,r*0.072,s,q*0.262,r*0.196),A.xo(s,A.cC(s,B.h7,s,B.a1e,n,s,o.r,B.ah,s,s,o.f,s),s,s,s,p,q*0.255,s),A.xo(s,A.ad(A.b([A.aL(A.b([A.k(o.c,s,s,s,s,A.ap(s,s,B.m,s,s,s,s,s,"AmiriQuran",s,s,n,s,s,B.C,s,1.15,!0,s,s,s,s,s,s,s,s),s,s,s),A.cx(s,s,m),A.bj(B.a0E,B.m,s,r*0.045)],l),B.k,B.h,B.al,0,s,s),A.cx(s,q*0.03,s),A.cc(!1,A.aq(6),!0,A.k(o.d,s,s,s,s,A.ap(s,s,B.e1,s,s,s,s,s,s,s,s,p,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s,!0,s,s,s,s,s,s,s,s,s,s,o.w,s,s,s,s,s,s,s),A.cx(s,q*0.018,s),A.k(o.e,s,s,s,s,A.ap(s,s,B.e1.U(0.85),s,s,s,s,s,s,s,s,r*0.029,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)],l),B.ev,B.h,B.i,0,B.o),s,s,s,m,q*0.38,s)],l),B.K,B.bK,s),q,r)},
+return A.cx(A.hF(B.cr,A.b([A.bgV(0,A.Br("assets/brand/header_band.webp",B.dB,B.o5,s,s)),A.xo(s,A.Br("assets/brand/imam_logo.webp",B.aa,B.o4,s,s),s,s,r*0.072,s,q*0.262,r*0.196),A.xo(s,A.cC(s,B.h7,s,B.a1e,n,s,o.r,B.ah,s,s,o.f,s),s,s,s,p,q*0.255,s),A.xo(s,A.ad(A.b([A.aL(A.b([A.k(o.c,s,s,s,s,A.ap(s,s,B.m,s,s,s,s,s,"AmiriQuran",s,s,n,s,s,B.C,s,1.15,!0,s,s,s,s,s,s,s,s),s,s,s),A.cx(s,s,m),A.bj(B.a0E,B.m,s,r*0.045)],l),B.k,B.h,B.al,0,s,s),A.cx(s,q*0.03,s),A.cc(!1,A.aq(6),!0,A.k(o.d,s,s,s,s,A.ap(s,s,B.e1,s,s,s,s,s,s,s,s,p,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s,!0,s,s,s,s,s,s,s,s,s,s,o.w,s,s,s,s,s,s,s),A.cx(s,q*0.018,s),A.k(o.e,s,s,s,s,A.ap(s,s,B.e1.U(0.85),s,s,s,s,s,s,s,s,r*0.029,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)],l),B.ev,B.h,B.i,0,B.o),s,s,s,m,q*0.38,s)],l),B.K,B.bK,s),q,r)},
 $S:645}
 A.Bl.prototype={
 awb(a){var s=A.aGB(a)
@@ -64712,7 +64712,7 @@ s=A.aM(a)
 return A.dx(!1,B.N,!0,p,A.cc(!1,o,!0,A.ba(r,A.ad(A.b([k,B.bq,A.k(this.d,2,B.aq,r,r,A.ap(r,r,s.f,r,r,r,r,r,r,r,r,10,r,r,r,r,1.15,!0,r,r,r,r,r,r,r,r),B.F,r,r)],t.p),B.k,B.bz,B.i,0,B.o),B.p,r,r,new A.b2(r,r,l,m,r,n,B.A),r,r,r,r,B.Z7,r,r,r),r,!0,r,r,r,r,r,r,r,r,r,r,this.e,r,r,r,r,r,r,r),B.p,q.b,0,r,r,r,r,r,B.aO)}}
 A.a60.prototype={
 f9(a,b){var s=null,r=new A.aKh(b.cA($.b0(),t.h).a),q=A.aM(a).w,p=A.aM(a).grh(),o=A.aq(14),n=A.c0(q.U(0.55),1.2),m=t.p
-return A.ba(s,A.aL(A.b([A.b7(A.ad(A.b([A.k(r.$1("sadaqaOnSoul"),s,s,s,s,A.ap(s,s,A.aM(a).r.U(0.9),s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.bq,A.k(r.$1("dedicationName"),s,s,s,s,A.ap(s,s,q,s,s,s,s,s,s,s,s,18,s,s,B.C,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.fS,A.k(r.$1("dedicationDua"),2,B.aq,s,s,A.ap(s,s,A.aM(a).r,s,s,s,s,s,s,s,s,9.5,s,s,s,s,1.25,!0,s,s,s,s,s,s,s,s),B.F,s,s)],m),B.k,B.bz,B.i,0,B.o),1),B.bf,new A.Xm(A.Br("assets/brand/sadaqa_circle.png",B.aa,B.o5,80,80),s)],m),B.k,B.h,B.i,0,s,s),B.p,s,s,new A.b2(s,s,n,o,s,p,B.A),s,92,s,s,B.Yf,s,s,s)}}
+return A.ba(s,A.aL(A.b([A.b7(A.ad(A.b([A.k(r.$1("sadaqaOnSoul"),s,s,s,s,A.ap(s,s,A.aM(a).r.U(0.9),s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.bq,A.k(r.$1("dedicationName"),s,s,s,s,A.ap(s,s,q,s,s,s,s,s,s,s,s,18,s,s,B.C,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.fS,A.k(r.$1("dedicationDua"),2,B.aq,s,s,A.ap(s,s,A.aM(a).r,s,s,s,s,s,s,s,s,9.5,s,s,s,s,1.25,!0,s,s,s,s,s,s,s,s),B.F,s,s)],m),B.k,B.bz,B.i,0,B.o),1),B.bf,new A.Xm(A.Br("assets/brand/sadaqa_circle.webp",B.aa,B.o5,80,80),s)],m),B.k,B.h,B.i,0,s,s),B.p,s,s,new A.b2(s,s,n,o,s,p,B.A),s,92,s,s,B.Yf,s,s,s)}}
 A.aKh.prototype={
 $1(a){return A.bZ(this.a,a)},
 $S:2}
@@ -67219,7 +67219,7 @@ $0(){A.mr(new A.km(this.a.a))
 this.b.aq(t.Pu).f.qv(B.aBJ)},
 $S:0}
 A.Xx.prototype={
-B(a){var s,r,q,p,o,n,m,l=null,k=new A.as1(a),j=[new A.hK("assets/ramadan/ic_imsakya.png","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",new A.arY(k)),new A.hK("assets/ramadan/ic_adhkar.png","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",new A.arZ(k)),new A.hK("assets/ramadan/ic_salati.png","\u0635\u0644\u0627\u062a\u064a",new A.as_(k)),new A.hK("assets/ramadan/ic_duaa.png","\u0623\u062f\u0639\u064a\u062a\u064a",new A.as0(k))],i=A.dk(l,B.w,l,!0,0,B.a2,l,B.dQ,l,l,A.k("\u0631\u0641\u064a\u0642 \u0631\u0645\u0636\u0627\u0646",l,l,l,l,B.aD.bV(17),l,l,l)),h=t.p,g=A.b([],h)
+B(a){var s,r,q,p,o,n,m,l=null,k=new A.as1(a),j=[new A.hK("assets/ramadan/ic_imsakya.webp","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",new A.arY(k)),new A.hK("assets/ramadan/ic_adhkar.webp","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",new A.arZ(k)),new A.hK("assets/ramadan/ic_salati.webp","\u0635\u0644\u0627\u062a\u064a",new A.as_(k)),new A.hK("assets/ramadan/ic_duaa.webp","\u0623\u062f\u0639\u064a\u062a\u064a",new A.as0(k))],i=A.dk(l,B.w,l,!0,0,B.a2,l,B.dQ,l,l,A.k("\u0631\u0641\u064a\u0642 \u0631\u0645\u0636\u0627\u0646",l,l,l,l,B.aD.bV(17),l,l,l)),h=t.p,g=A.b([],h)
 for(s=0;s<B.f.fV(2);++s){r=s===0?9:0
 q=A.b([],h)
 for(p=s*2,o=0;o<2;++o){n=A.b([],h)
@@ -67537,7 +67537,7 @@ r=A.k(r,m,m,m,m,B.P.ce(B.ky,12),B.F,m,m)
 k=A.k(k,m,m,m,m,B.P.ce(B.bF,12.5),B.F,m,m)
 q=q?21:34
 n=t.p
-return A.hF(B.cr,A.b([A.cx(new A.JG(A.ad(A.b([r,B.P1,k,new A.U(B.Z1,A.bfU(A.k(p,1,m,m,m,B.PG.aaN(q,A.b([new A.lQ(B.m.U(0.45),B.l,24)],t.kO)),m,m,m),B.o6),m)],n),B.X,B.h,B.i,0,B.o),m),m,o.a.a-28),A.xo(m,new A.hd(!0,A.Br("assets/ramadan/fanoos.png",B.aa,m,98,98),m),m,m,m,-18,-30,m)],n),B.p,B.bK,m)}}
+return A.hF(B.cr,A.b([A.cx(new A.JG(A.ad(A.b([r,B.P1,k,new A.U(B.Z1,A.bfU(A.k(p,1,m,m,m,B.PG.aaN(q,A.b([new A.lQ(B.m.U(0.45),B.l,24)],t.kO)),m,m,m),B.o6),m)],n),B.X,B.h,B.i,0,B.o),m),m,o.a.a-28),A.xo(m,new A.hd(!0,A.Br("assets/ramadan/fanoos.webp",B.aa,m,98,98),m),m,m,m,-18,-30,m)],n),B.p,B.bK,m)}}
 A.ah0.prototype={
 B(a){var s,r,q,p,o=null,n=this.c,m=n.gaOD(),l=n.kh(n.e),k=n.e,j=l.aU4(k,n.kh(k.D(0,B.p1)))
 l=j==null
@@ -67557,7 +67557,7 @@ B(a){var s=null,r=A.k(this.c,s,s,s,s,B.P.ce(B.cK,10),s,s,s),q=t.p,p=A.b([A.k(thi
 if(o.length!==0)B.b.O(p,A.b([B.dv,new A.jK(1,B.dG,A.k(o,1,B.aq,s,s,B.P.ce(B.ky,10.5),s,s,s),s)],q))
 return A.ad(A.b([r,B.P1,A.aL(p,B.k,B.bz,B.i,0,s,s)],q),B.k,B.h,B.i,0,B.o)}}
 A.akN.prototype={
-B(a){var s,r,q,p,o,n,m,l="assets/ramadan/ic_quran.png",k="assets/ramadan/ic_duaa.png",j=null,i=new A.b9K(a),h=[new A.hK(l,"\u062a\u062d\u062f\u064a \u062e\u062a\u0645 \u0627\u0644\u0642\u0631\u0622\u0646",new A.b9D(i)),new A.hK(k,"\u0645\u0648\u0633\u0648\u0639\u0629 \u0623\u062f\u0639\u064a\u0629 \u0631\u0645\u0636\u0627\u0646",new A.b9E(i)),new A.hK("assets/ramadan/ic_salati.png","\u0633\u062c\u0644 \u062d\u0633\u0646\u0627\u062a\u064a",new A.b9F(i)),new A.hK("assets/ramadan/ic_qiyam.png","\u0644\u064a\u0627\u0644\u064a \u0627\u0644\u0639\u0634\u0631 \u0627\u0644\u0623\u0648\u0627\u062e\u0631",new A.b9G(i)),new A.hK(l,"\u0625\u0630\u0627\u0639\u0629 \u0627\u0644\u0625\u0645\u0627\u0645",new A.b9H(i)),new A.hK(k,"\u0628\u0627\u0628 \u0627\u0644\u0635\u062f\u0642\u0629",new A.b9I(i)),new A.hK("assets/ramadan/ic_adhkar.png","\u0631\u0641\u064a\u0642 \u0631\u0645\u0636\u0627\u0646",new A.b9J(i))],g=t.p,f=A.b([],g)
+B(a){var s,r,q,p,o,n,m,l="assets/ramadan/ic_quran.webp",k="assets/ramadan/ic_duaa.webp",j=null,i=new A.b9K(a),h=[new A.hK(l,"\u062a\u062d\u062f\u064a \u062e\u062a\u0645 \u0627\u0644\u0642\u0631\u0622\u0646",new A.b9D(i)),new A.hK(k,"\u0645\u0648\u0633\u0648\u0639\u0629 \u0623\u062f\u0639\u064a\u0629 \u0631\u0645\u0636\u0627\u0646",new A.b9E(i)),new A.hK("assets/ramadan/ic_salati.webp","\u0633\u062c\u0644 \u062d\u0633\u0646\u0627\u062a\u064a",new A.b9F(i)),new A.hK("assets/ramadan/ic_qiyam.webp","\u0644\u064a\u0627\u0644\u064a \u0627\u0644\u0639\u0634\u0631 \u0627\u0644\u0623\u0648\u0627\u062e\u0631",new A.b9G(i)),new A.hK(l,"\u0625\u0630\u0627\u0639\u0629 \u0627\u0644\u0625\u0645\u0627\u0645",new A.b9H(i)),new A.hK(k,"\u0628\u0627\u0628 \u0627\u0644\u0635\u062f\u0642\u0629",new A.b9I(i)),new A.hK("assets/ramadan/ic_adhkar.webp","\u0631\u0641\u064a\u0642 \u0631\u0645\u0636\u0627\u0646",new A.b9J(i))],g=t.p,f=A.b([],g)
 for(s=0;s<B.e.fV(2.3333333333333335);++s){r=s===0?9:0
 q=A.b([],g)
 for(p=s*3,o=0;o<3;++o){n=A.b([],g)
@@ -67593,7 +67593,7 @@ A.b9J.prototype={
 $0(){return this.a.$1(B.Wr)},
 $S:0}
 A.af2.prototype={
-B(a){var s,r,q=null,p=this.c,o=B.e.aJ(B.e.bS(p.Q/604,0,1)*100),n=A.aq(19),m=A.aq(19),l=A.c0(B.VF,1),k=A.b([new A.c8(0,B.aj,B.v.U(0.32),B.jA,22)],t.G),j=A.xo(q,A.Br("assets/ramadan/kh_book.png",B.aa,q,q,104),q,q,q,-10,-8,q),i=A.k("\u062a\u062d\u062f\u064a \u062e\u062a\u0645 \u0627\u0644\u0642\u0631\u0622\u0646",q,q,q,q,B.aD.ce(B.fk,15),B.F,q,q),h=A.k("\u0623\u0643\u0645\u0644 \u0648\u0631\u062f\u0643 \u0648\u0627\u0642\u062a\u0631\u0628 \u0645\u0646 \u0627\u0644\u062e\u062a\u0645\u0629",q,q,q,q,B.P.ce(B.Wm,10),B.F,q,q),g=A.aq(8)
+B(a){var s,r,q=null,p=this.c,o=B.e.aJ(B.e.bS(p.Q/604,0,1)*100),n=A.aq(19),m=A.aq(19),l=A.c0(B.VF,1),k=A.b([new A.c8(0,B.aj,B.v.U(0.32),B.jA,22)],t.G),j=A.xo(q,A.Br("assets/ramadan/kh_book.webp",B.aa,q,q,104),q,q,q,-10,-8,q),i=A.k("\u062a\u062d\u062f\u064a \u062e\u062a\u0645 \u0627\u0644\u0642\u0631\u0622\u0646",q,q,q,q,B.aD.ce(B.fk,15),B.F,q,q),h=A.k("\u0623\u0643\u0645\u0644 \u0648\u0631\u062f\u0643 \u0648\u0627\u0642\u062a\u0631\u0628 \u0645\u0646 \u0627\u0644\u062e\u062a\u0645\u0629",q,q,q,q,B.P.ce(B.Wm,10),B.F,q,q),g=A.aq(8)
 p=B.e.bS(p.Q/604,0,1)
 p=A.b7(A.vC(g,A.Kr(B.fk.U(0.14),q,13,p,B.Rq),B.b3),1)
 g=A.aq(20)
@@ -67605,7 +67605,7 @@ $0(){var s=this.a
 return A.d7(s,!1).lo(A.a4Y(s,B.xG),t.H)},
 $S:0}
 A.abW.prototype={
-B(a){var s,r,q,p=null,o=new A.aV7(a),n=[new A.hK("assets/ramadan/ic_imsakya.png","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",new A.aV3(o)),new A.hK("assets/ramadan/ic_adhkar.png","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",new A.aV4(o)),new A.hK("assets/ramadan/ic_salati.png","\u0635\u0644\u0627\u062a\u064a",new A.aV5(o)),new A.hK("assets/ramadan/ic_duaa.png","\u0623\u062f\u0639\u064a\u062a\u064a",new A.aV6(o))],m=t.p,l=A.b([],m)
+B(a){var s,r,q,p=null,o=new A.aV7(a),n=[new A.hK("assets/ramadan/ic_imsakya.webp","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",new A.aV3(o)),new A.hK("assets/ramadan/ic_adhkar.webp","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",new A.aV4(o)),new A.hK("assets/ramadan/ic_salati.webp","\u0635\u0644\u0627\u062a\u064a",new A.aV5(o)),new A.hK("assets/ramadan/ic_duaa.webp","\u0623\u062f\u0639\u064a\u062a\u064a",new A.aV6(o))],m=t.p,l=A.b([],m)
 for(s=0;s<4;++s){r=A.b([],m)
 if(s>0)r.push(B.aBo)
 q=n[s]
@@ -68225,7 +68225,7 @@ A.FM.prototype={
 B(a){var s=null,r=A.aq(16),q=A.c0(B.m.U(0.28),1),p=this.c,o=t.p
 return A.ba(s,A.ad(A.b([A.k(p.b,s,s,s,s,B.c1.pE(15,1.9),s,B.a0,s),B.br,A.aL(A.b([A.bj(B.lr,B.m.U(0.75),s,13),B.jX,A.b7(A.k(A.cm(p.c),s,s,s,s,B.P.ce(B.m.U(0.85),10.5),s,s,s),1),A.cC(s,s,s,A.bj(B.xn,B.m.U(0.85),s,18),s,s,this.e,s,s,s,"\u0645\u0634\u0627\u0631\u0643\u0629",B.f_),A.cC(s,s,s,A.bj(B.q_,B.m.U(0.85),s,18),s,s,this.d,s,s,s,"\u0646\u0633\u062e",B.f_)],o),B.k,B.h,B.i,0,s,s)],o),B.X,B.h,B.i,0,B.o),B.p,s,s,new A.b2(s,s,q,r,s,B.bl,B.A),s,s,s,s,B.wp,s,s,s)}}
 A.a5_.prototype={
-B(a){var s,r,q=null,p=new A.aHK(a),o=[B.ayt,B.ayp,B.ayo,B.ayr,B.ays,B.ayq],n=A.k("\u0627\u0644\u062e\u062f\u0645\u0627\u062a",q,q,q,q,B.aD.bV(20),q,q,q),m=t.p,l=A.b([],m)
+B(a){var s,r,q=null,p=new A.aHK(a),o=[B.ayq,B.ayr,B.ayp,B.ayt,B.ays,B.ayo],n=A.k("\u0627\u0644\u062e\u062f\u0645\u0627\u062a",q,q,q,q,B.aD.bV(20),q,q,q),m=t.p,l=A.b([],m)
 for(s=0;s<6;++s){r=o[s]
 l.push(new A.xE(r.a,r.b,new A.aHJ(p,r),q))}return A.eg(A.b([n,B.V,A.axW(1.05,l,3,9,9,B.mE,!0),B.jY,A.k("\u0643\u0644 \u0645\u0627 \u0647\u0646\u0627 \u064a\u0639\u0645\u0644 \u0628\u062f\u0648\u0646 \u0625\u0646\u062a\u0631\u0646\u062a\u060c \u0648\u0627\u0644\u0645\u0648\u0627\u0642\u064a\u062a \u0645\u062d\u0633\u0648\u0628\u0629 \u0639\u0644\u0649 \u0627\u0644\u062c\u0647\u0627\u0632 \u0645\u0646 \u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a \u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0645\u062e\u062a\u0627\u0631\u0629.",q,q,q,q,B.P.ce(B.cK,11),q,q,q)],m),B.wq,q,B.W,!1)}}
 A.aHK.prototype={
@@ -68257,7 +68257,7 @@ A.aHp.prototype={
 $0(){return A.d7(this.a,!1).yS()},
 $S:0}
 A.a4V.prototype={
-B(a){return A.hF(B.cr,A.b([B.Wq,A.Br("assets/ramadan/bg_ramadan.png",B.dB,B.o5,null,null),B.X6,this.c],t.p),B.K,B.aBP,null)}}
+B(a){return A.hF(B.cr,A.b([B.Wq,A.Br("assets/ramadan/bg_ramadan.webp",B.dB,B.o5,null,null),B.X6,this.c],t.p),B.K,B.aBP,null)}}
 A.LP.prototype={
 a0(){return new A.ahk()}}
 A.ahk.prototype={
@@ -146598,12 +146598,12 @@ B.ayh=new A.ar(B.jM,B.jL)
 B.ayi=new A.ar(!0,!1)
 B.ayj=new A.ar(!0,!0)
 B.ayl=new A.ar(B.ne,B.nd)
-B.ayo=new A.r_("assets/ramadan/ic_adhkar.png","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",B.nW)
-B.ayp=new A.r_("assets/ramadan/ic_imsakya.png","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",B.j7)
-B.ayq=new A.r_("assets/ramadan/ic_qiyam.png","\u0627\u0644\u0639\u0634\u0631 \u0627\u0644\u0623\u0648\u0627\u062e\u0631",B.xH)
-B.ayr=new A.r_("assets/ramadan/ic_duaa.png","\u0623\u062f\u0639\u064a\u0629 \u0631\u0645\u0636\u0627\u0646",B.nX)
-B.ays=new A.r_("assets/ramadan/ic_salati.png","\u0627\u0644\u062e\u062a\u0645\u0629",B.xG)
-B.ayt=new A.r_("assets/ramadan/ic_quran.png","\u0642\u0627\u0631\u0626 \u0627\u0644\u0642\u0631\u0622\u0646",B.Ng)
+B.ayo=new A.r_("assets/ramadan/ic_qiyam.webp","\u0627\u0644\u0639\u0634\u0631 \u0627\u0644\u0623\u0648\u0627\u062e\u0631",B.xH)
+B.ayp=new A.r_("assets/ramadan/ic_adhkar.webp","\u0627\u0644\u0623\u0630\u0643\u0627\u0631",B.nW)
+B.ayq=new A.r_("assets/ramadan/ic_quran.webp","\u0642\u0627\u0631\u0626 \u0627\u0644\u0642\u0631\u0622\u0646",B.Ng)
+B.ayr=new A.r_("assets/ramadan/ic_imsakya.webp","\u0627\u0644\u0625\u0645\u0633\u0627\u0643\u064a\u0629",B.j7)
+B.ays=new A.r_("assets/ramadan/ic_salati.webp","\u0627\u0644\u062e\u062a\u0645\u0629",B.xG)
+B.ayt=new A.r_("assets/ramadan/ic_duaa.webp","\u0623\u062f\u0639\u064a\u0629 \u0631\u0645\u0636\u0627\u0646",B.nX)
 B.ayu=new A.K(-1/0,-1/0,1/0,1/0)
 B.i_=new A.K(-1e9,-1e9,1e9,1e9)
 B.ayv=new A.qd(0,0,0,0)
