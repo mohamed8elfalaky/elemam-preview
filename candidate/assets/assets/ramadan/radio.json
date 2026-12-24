@@ -1,0 +1,73 @@
+{
+ "note": "البثوث ملك لأصحابها، ومصدرها mp3quran.net — استماع مجاني.",
+ "source": "mp3quran.net — استماع مجاني (قائمة الراديو v3، تُبثّ من qurango.net)",
+ "streams": [
+  {
+   "id": "maher",
+   "name": "ماهر المعيقلي",
+   "url": "https://backup.qurango.net/radio/maher",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "other"
+  },
+  {
+   "id": "mishary_alafasi",
+   "name": "مشاري العفاسي",
+   "url": "https://backup.qurango.net/radio/mishary_alafasi",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "other"
+  },
+  {
+   "id": "saad_alghamdi",
+   "name": "سعد الغامدي",
+   "url": "https://backup.qurango.net/radio/saad_alghamdi",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "khashi"
+  },
+  {
+   "id": "ahmad_alajmy",
+   "name": "أحمد العجمي",
+   "url": "https://backup.qurango.net/radio/ahmad_alajmy",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "other"
+  },
+  {
+   "id": "alhussary",
+   "name": "محمود خليل الحصري",
+   "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "khashi"
+  },
+  {
+   "id": "alminshawi",
+   "name": "محمد صديق المنشاوي",
+   "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
+   "source": "mp3quran.net — استماع مجاني",
+   "group": "khashi"
+  }
+ ],
+ "adhan": [
+  {
+   "id": "adhan-1",
+   "name": "أذان ١",
+   "asset": "assets/audio/adhan.mp3",
+   "source": "Wikimedia Commons — Beautiful adhan (CC)"
+  },
+  {
+   "id": "adhan-2",
+   "name": "أذان ٢",
+   "asset": "assets/audio/adhan-2.mp3",
+   "source": "Wikimedia Commons — Azan (CC)"
+  },
+  {
+   "id": "adhan-3",
+   "name": "أذان من المسجد النبوي",
+   "asset": "assets/audio/adhan-3.mp3",
+   "source": "Wikimedia Commons — call to prayer from the Prophet's Mosque (CC)"
+  }
+ ],
+ "groups": {
+  "khashi": "تلاوات خاشعة",
+  "other": "تلاوات أخرى",
+  "note": "ترتيب للاستماع فقط — كل التلاوات متاحة كما هي."
+ }
+}
