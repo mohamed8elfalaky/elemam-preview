@@ -1,0 +1,2876 @@
+{
+ "book": "ibn-kathir",
+ "title_ar": "تفسير ابن كثير",
+ "source": "spa5k/tafsir_api",
+ "source_version": "v1.2.3",
+ "license": "MIT",
+ "entry_count": 6236,
+ "surah_count": 114,
+ "footnotes_stripped": 106839,
+ "chunks": [
+  {
+   "file": "surah-001-part-01.json",
+   "surah": 1,
+   "ayah_from": 1,
+   "ayah_to": 7,
+   "entries": 7,
+   "bytes": 160601
+  },
+  {
+   "file": "surah-002-part-01.json",
+   "surah": 2,
+   "ayah_from": 1,
+   "ayah_to": 15,
+   "entries": 15,
+   "bytes": 278345
+  },
+  {
+   "file": "surah-002-part-02.json",
+   "surah": 2,
+   "ayah_from": 16,
+   "ayah_to": 26,
+   "entries": 11,
+   "bytes": 254554
+  },
+  {
+   "file": "surah-002-part-03.json",
+   "surah": 2,
+   "ayah_from": 27,
+   "ayah_to": 40,
+   "entries": 14,
+   "bytes": 279387
+  },
+  {
+   "file": "surah-002-part-04.json",
+   "surah": 2,
+   "ayah_from": 41,
+   "ayah_to": 59,
+   "entries": 19,
+   "bytes": 272730
+  },
+  {
+   "file": "surah-002-part-05.json",
+   "surah": 2,
+   "ayah_from": 60,
+   "ayah_to": 77,
+   "entries": 18,
+   "bytes": 265788
+  },
+  {
+   "file": "surah-002-part-06.json",
+   "surah": 2,
+   "ayah_from": 78,
+   "ayah_to": 96,
+   "entries": 19,
+   "bytes": 240601
+  },
+  {
+   "file": "surah-002-part-07.json",
+   "surah": 2,
+   "ayah_from": 97,
+   "ayah_to": 99,
+   "entries": 3,
+   "bytes": 211357
+  },
+  {
+   "file": "surah-002-part-08.json",
+   "surah": 2,
+   "ayah_from": 100,
+   "ayah_to": 101,
+   "entries": 2,
+   "bytes": 235639
+  },
+  {
+   "file": "surah-002-part-09.json",
+   "surah": 2,
+   "ayah_from": 102,
+   "ayah_to": 105,
+   "entries": 4,
+   "bytes": 256917
+  },
+  {
+   "file": "surah-002-part-10.json",
+   "surah": 2,
+   "ayah_from": 106,
+   "ayah_to": 123,
+   "entries": 18,
+   "bytes": 263508
+  },
+  {
+   "file": "surah-002-part-11.json",
+   "surah": 2,
+   "ayah_from": 124,
+   "ayah_to": 126,
+   "entries": 3,
+   "bytes": 214393
+  },
+  {
+   "file": "surah-002-part-12.json",
+   "surah": 2,
+   "ayah_from": 127,
+   "ayah_to": 131,
+   "entries": 5,
+   "bytes": 279576
+  },
+  {
+   "file": "surah-002-part-13.json",
+   "surah": 2,
+   "ayah_from": 132,
+   "ayah_to": 160,
+   "entries": 29,
+   "bytes": 279732
+  },
+  {
+   "file": "surah-002-part-14.json",
+   "surah": 2,
+   "ayah_from": 161,
+   "ayah_to": 182,
+   "entries": 22,
+   "bytes": 273183
+  },
+  {
+   "file": "surah-002-part-15.json",
+   "surah": 2,
+   "ayah_from": 183,
+   "ayah_to": 195,
+   "entries": 13,
+   "bytes": 279895
+  },
+  {
+   "file": "surah-002-part-16.json",
+   "surah": 2,
+   "ayah_from": 196,
+   "ayah_to": 207,
+   "entries": 12,
+   "bytes": 279009
+  },
+  {
+   "file": "surah-002-part-17.json",
+   "surah": 2,
+   "ayah_from": 208,
+   "ayah_to": 222,
+   "entries": 15,
+   "bytes": 247445
+  },
+  {
+   "file": "surah-002-part-18.json",
+   "surah": 2,
+   "ayah_from": 223,
+   "ayah_to": 229,
+   "entries": 7,
+   "bytes": 278986
+  },
+  {
+   "file": "surah-002-part-19.json",
+   "surah": 2,
+   "ayah_from": 230,
+   "ayah_to": 238,
+   "entries": 9,
+   "bytes": 262063
+  },
+  {
+   "file": "surah-002-part-20.json",
+   "surah": 2,
+   "ayah_from": 239,
+   "ayah_to": 254,
+   "entries": 16,
+   "bytes": 245808
+  },
+  {
+   "file": "surah-002-part-21.json",
+   "surah": 2,
+   "ayah_from": 255,
+   "ayah_to": 271,
+   "entries": 17,
+   "bytes": 266163
+  },
+  {
+   "file": "surah-002-part-22.json",
+   "surah": 2,
+   "ayah_from": 272,
+   "ayah_to": 281,
+   "entries": 10,
+   "bytes": 277315
+  },
+  {
+   "file": "surah-002-part-23.json",
+   "surah": 2,
+   "ayah_from": 282,
+   "ayah_to": 286,
+   "entries": 5,
+   "bytes": 130407
+  },
+  {
+   "file": "surah-003-part-01.json",
+   "surah": 3,
+   "ayah_from": 1,
+   "ayah_to": 17,
+   "entries": 17,
+   "bytes": 265563
+  },
+  {
+   "file": "surah-003-part-02.json",
+   "surah": 3,
+   "ayah_from": 18,
+   "ayah_to": 48,
+   "entries": 31,
+   "bytes": 275585
+  },
+  {
+   "file": "surah-003-part-03.json",
+   "surah": 3,
+   "ayah_from": 49,
+   "ayah_to": 62,
+   "entries": 14,
+   "bytes": 253333
+  },
+  {
+   "file": "surah-003-part-04.json",
+   "surah": 3,
+   "ayah_from": 63,
+   "ayah_to": 93,
+   "entries": 31,
+   "bytes": 272711
+  },
+  {
+   "file": "surah-003-part-05.json",
+   "surah": 3,
+   "ayah_from": 94,
+   "ayah_to": 109,
+   "entries": 16,
+   "bytes": 231509
+  },
+  {
+   "file": "surah-003-part-06.json",
+   "surah": 3,
+   "ayah_from": 110,
+   "ayah_to": 120,
+   "entries": 11,
+   "bytes": 268200
+  },
+  {
+   "file": "surah-003-part-07.json",
+   "surah": 3,
+   "ayah_from": 121,
+   "ayah_to": 130,
+   "entries": 10,
+   "bytes": 251453
+  },
+  {
+   "file": "surah-003-part-08.json",
+   "surah": 3,
+   "ayah_from": 131,
+   "ayah_to": 135,
+   "entries": 5,
+   "bytes": 242361
+  },
+  {
+   "file": "surah-003-part-09.json",
+   "surah": 3,
+   "ayah_from": 136,
+   "ayah_to": 149,
+   "entries": 14,
+   "bytes": 269181
+  },
+  {
+   "file": "surah-003-part-10.json",
+   "surah": 3,
+   "ayah_from": 150,
+   "ayah_to": 153,
+   "entries": 4,
+   "bytes": 279613
+  },
+  {
+   "file": "surah-003-part-11.json",
+   "surah": 3,
+   "ayah_from": 154,
+   "ayah_to": 162,
+   "entries": 9,
+   "bytes": 255302
+  },
+  {
+   "file": "surah-003-part-12.json",
+   "surah": 3,
+   "ayah_from": 163,
+   "ayah_to": 170,
+   "entries": 8,
+   "bytes": 238067
+  },
+  {
+   "file": "surah-003-part-13.json",
+   "surah": 3,
+   "ayah_from": 171,
+   "ayah_to": 174,
+   "entries": 4,
+   "bytes": 254685
+  },
+  {
+   "file": "surah-003-part-14.json",
+   "surah": 3,
+   "ayah_from": 175,
+   "ayah_to": 189,
+   "entries": 15,
+   "bytes": 256607
+  },
+  {
+   "file": "surah-003-part-15.json",
+   "surah": 3,
+   "ayah_from": 190,
+   "ayah_to": 199,
+   "entries": 10,
+   "bytes": 265477
+  },
+  {
+   "file": "surah-003-part-16.json",
+   "surah": 3,
+   "ayah_from": 200,
+   "ayah_to": 200,
+   "entries": 1,
+   "bytes": 56303
+  },
+  {
+   "file": "surah-004-part-01.json",
+   "surah": 4,
+   "ayah_from": 1,
+   "ayah_to": 10,
+   "entries": 10,
+   "bytes": 269691
+  },
+  {
+   "file": "surah-004-part-02.json",
+   "surah": 4,
+   "ayah_from": 11,
+   "ayah_to": 21,
+   "entries": 11,
+   "bytes": 245724
+  },
+  {
+   "file": "surah-004-part-03.json",
+   "surah": 4,
+   "ayah_from": 22,
+   "ayah_to": 28,
+   "entries": 7,
+   "bytes": 237051
+  },
+  {
+   "file": "surah-004-part-04.json",
+   "surah": 4,
+   "ayah_from": 29,
+   "ayah_to": 30,
+   "entries": 2,
+   "bytes": 192195
+  },
+  {
+   "file": "surah-004-part-05.json",
+   "surah": 4,
+   "ayah_from": 31,
+   "ayah_to": 41,
+   "entries": 11,
+   "bytes": 263703
+  },
+  {
+   "file": "surah-004-part-06.json",
+   "surah": 4,
+   "ayah_from": 42,
+   "ayah_to": 51,
+   "entries": 10,
+   "bytes": 273976
+  },
+  {
+   "file": "surah-004-part-07.json",
+   "surah": 4,
+   "ayah_from": 52,
+   "ayah_to": 69,
+   "entries": 18,
+   "bytes": 268716
+  },
+  {
+   "file": "surah-004-part-08.json",
+   "surah": 4,
+   "ayah_from": 70,
+   "ayah_to": 88,
+   "entries": 19,
+   "bytes": 266608
+  },
+  {
+   "file": "surah-004-part-09.json",
+   "surah": 4,
+   "ayah_from": 89,
+   "ayah_to": 99,
+   "entries": 11,
+   "bytes": 271397
+  },
+  {
+   "file": "surah-004-part-10.json",
+   "surah": 4,
+   "ayah_from": 100,
+   "ayah_to": 113,
+   "entries": 14,
+   "bytes": 276020
+  },
+  {
+   "file": "surah-004-part-11.json",
+   "surah": 4,
+   "ayah_from": 114,
+   "ayah_to": 125,
+   "entries": 12,
+   "bytes": 275748
+  },
+  {
+   "file": "surah-004-part-12.json",
+   "surah": 4,
+   "ayah_from": 126,
+   "ayah_to": 143,
+   "entries": 18,
+   "bytes": 272968
+  },
+  {
+   "file": "surah-004-part-13.json",
+   "surah": 4,
+   "ayah_from": 144,
+   "ayah_to": 155,
+   "entries": 12,
+   "bytes": 215705
+  },
+  {
+   "file": "surah-004-part-14.json",
+   "surah": 4,
+   "ayah_from": 156,
+   "ayah_to": 157,
+   "entries": 2,
+   "bytes": 246119
+  },
+  {
+   "file": "surah-004-part-15.json",
+   "surah": 4,
+   "ayah_from": 158,
+   "ayah_to": 162,
+   "entries": 5,
+   "bytes": 274304
+  },
+  {
+   "file": "surah-004-part-16.json",
+   "surah": 4,
+   "ayah_from": 163,
+   "ayah_to": 176,
+   "entries": 14,
+   "bytes": 231830
+  },
+  {
+   "file": "surah-005-part-01.json",
+   "surah": 5,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 266089
+  },
+  {
+   "file": "surah-005-part-02.json",
+   "surah": 5,
+   "ayah_from": 6,
+   "ayah_to": 19,
+   "entries": 14,
+   "bytes": 263201
+  },
+  {
+   "file": "surah-005-part-03.json",
+   "surah": 5,
+   "ayah_from": 20,
+   "ayah_to": 24,
+   "entries": 5,
+   "bytes": 263141
+  },
+  {
+   "file": "surah-005-part-04.json",
+   "surah": 5,
+   "ayah_from": 25,
+   "ayah_to": 28,
+   "entries": 4,
+   "bytes": 225247
+  },
+  {
+   "file": "surah-005-part-05.json",
+   "surah": 5,
+   "ayah_from": 29,
+   "ayah_to": 32,
+   "entries": 4,
+   "bytes": 244955
+  },
+  {
+   "file": "surah-005-part-06.json",
+   "surah": 5,
+   "ayah_from": 33,
+   "ayah_to": 39,
+   "entries": 7,
+   "bytes": 254254
+  },
+  {
+   "file": "surah-005-part-07.json",
+   "surah": 5,
+   "ayah_from": 40,
+   "ayah_to": 48,
+   "entries": 9,
+   "bytes": 275531
+  },
+  {
+   "file": "surah-005-part-08.json",
+   "surah": 5,
+   "ayah_from": 49,
+   "ayah_to": 61,
+   "entries": 13,
+   "bytes": 268028
+  },
+  {
+   "file": "surah-005-part-09.json",
+   "surah": 5,
+   "ayah_from": 62,
+   "ayah_to": 79,
+   "entries": 18,
+   "bytes": 260418
+  },
+  {
+   "file": "surah-005-part-10.json",
+   "surah": 5,
+   "ayah_from": 80,
+   "ayah_to": 89,
+   "entries": 10,
+   "bytes": 213038
+  },
+  {
+   "file": "surah-005-part-11.json",
+   "surah": 5,
+   "ayah_from": 90,
+   "ayah_to": 93,
+   "entries": 4,
+   "bytes": 267681
+  },
+  {
+   "file": "surah-005-part-12.json",
+   "surah": 5,
+   "ayah_from": 94,
+   "ayah_to": 101,
+   "entries": 8,
+   "bytes": 263189
+  },
+  {
+   "file": "surah-005-part-13.json",
+   "surah": 5,
+   "ayah_from": 102,
+   "ayah_to": 112,
+   "entries": 11,
+   "bytes": 268377
+  },
+  {
+   "file": "surah-005-part-14.json",
+   "surah": 5,
+   "ayah_from": 113,
+   "ayah_to": 120,
+   "entries": 8,
+   "bytes": 200483
+  },
+  {
+   "file": "surah-006-part-01.json",
+   "surah": 6,
+   "ayah_from": 1,
+   "ayah_to": 33,
+   "entries": 33,
+   "bytes": 269511
+  },
+  {
+   "file": "surah-006-part-02.json",
+   "surah": 6,
+   "ayah_from": 34,
+   "ayah_to": 53,
+   "entries": 20,
+   "bytes": 266272
+  },
+  {
+   "file": "surah-006-part-03.json",
+   "surah": 6,
+   "ayah_from": 54,
+   "ayah_to": 64,
+   "entries": 11,
+   "bytes": 234680
+  },
+  {
+   "file": "surah-006-part-04.json",
+   "surah": 6,
+   "ayah_from": 65,
+   "ayah_to": 74,
+   "entries": 10,
+   "bytes": 266806
+  },
+  {
+   "file": "surah-006-part-05.json",
+   "surah": 6,
+   "ayah_from": 75,
+   "ayah_to": 86,
+   "entries": 12,
+   "bytes": 269993
+  },
+  {
+   "file": "surah-006-part-06.json",
+   "surah": 6,
+   "ayah_from": 87,
+   "ayah_to": 111,
+   "entries": 25,
+   "bytes": 264267
+  },
+  {
+   "file": "surah-006-part-07.json",
+   "surah": 6,
+   "ayah_from": 112,
+   "ayah_to": 144,
+   "entries": 33,
+   "bytes": 269368
+  },
+  {
+   "file": "surah-006-part-08.json",
+   "surah": 6,
+   "ayah_from": 145,
+   "ayah_to": 165,
+   "entries": 21,
+   "bytes": 235991
+  },
+  {
+   "file": "surah-007-part-01.json",
+   "surah": 7,
+   "ayah_from": 1,
+   "ayah_to": 41,
+   "entries": 41,
+   "bytes": 277250
+  },
+  {
+   "file": "surah-007-part-02.json",
+   "surah": 7,
+   "ayah_from": 42,
+   "ayah_to": 71,
+   "entries": 30,
+   "bytes": 268346
+  },
+  {
+   "file": "surah-007-part-03.json",
+   "surah": 7,
+   "ayah_from": 72,
+   "ayah_to": 100,
+   "entries": 29,
+   "bytes": 278555
+  },
+  {
+   "file": "surah-007-part-04.json",
+   "surah": 7,
+   "ayah_from": 101,
+   "ayah_to": 143,
+   "entries": 43,
+   "bytes": 276860
+  },
+  {
+   "file": "surah-007-part-05.json",
+   "surah": 7,
+   "ayah_from": 144,
+   "ayah_to": 171,
+   "entries": 28,
+   "bytes": 251661
+  },
+  {
+   "file": "surah-007-part-06.json",
+   "surah": 7,
+   "ayah_from": 172,
+   "ayah_to": 186,
+   "entries": 15,
+   "bytes": 257385
+  },
+  {
+   "file": "surah-007-part-07.json",
+   "surah": 7,
+   "ayah_from": 187,
+   "ayah_to": 206,
+   "entries": 20,
+   "bytes": 254345
+  },
+  {
+   "file": "surah-008-part-01.json",
+   "surah": 8,
+   "ayah_from": 1,
+   "ayah_to": 12,
+   "entries": 12,
+   "bytes": 272711
+  },
+  {
+   "file": "surah-008-part-02.json",
+   "surah": 8,
+   "ayah_from": 13,
+   "ayah_to": 33,
+   "entries": 21,
+   "bytes": 271966
+  },
+  {
+   "file": "surah-008-part-03.json",
+   "surah": 8,
+   "ayah_from": 34,
+   "ayah_to": 49,
+   "entries": 16,
+   "bytes": 275878
+  },
+  {
+   "file": "surah-008-part-04.json",
+   "surah": 8,
+   "ayah_from": 50,
+   "ayah_to": 75,
+   "entries": 26,
+   "bytes": 251704
+  },
+  {
+   "file": "surah-009-part-01.json",
+   "surah": 9,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 273897
+  },
+  {
+   "file": "surah-009-part-02.json",
+   "surah": 9,
+   "ayah_from": 28,
+   "ayah_to": 58,
+   "entries": 31,
+   "bytes": 275727
+  },
+  {
+   "file": "surah-009-part-03.json",
+   "surah": 9,
+   "ayah_from": 59,
+   "ayah_to": 91,
+   "entries": 33,
+   "bytes": 279171
+  },
+  {
+   "file": "surah-009-part-04.json",
+   "surah": 9,
+   "ayah_from": 92,
+   "ayah_to": 117,
+   "entries": 26,
+   "bytes": 266054
+  },
+  {
+   "file": "surah-009-part-05.json",
+   "surah": 9,
+   "ayah_from": 118,
+   "ayah_to": 129,
+   "entries": 12,
+   "bytes": 126251
+  },
+  {
+   "file": "surah-010-part-01.json",
+   "surah": 10,
+   "ayah_from": 1,
+   "ayah_to": 46,
+   "entries": 46,
+   "bytes": 278884
+  },
+  {
+   "file": "surah-010-part-02.json",
+   "surah": 10,
+   "ayah_from": 47,
+   "ayah_to": 91,
+   "entries": 45,
+   "bytes": 271888
+  },
+  {
+   "file": "surah-010-part-03.json",
+   "surah": 10,
+   "ayah_from": 92,
+   "ayah_to": 109,
+   "entries": 18,
+   "bytes": 83317
+  },
+  {
+   "file": "surah-011-part-01.json",
+   "surah": 11,
+   "ayah_from": 1,
+   "ayah_to": 43,
+   "entries": 43,
+   "bytes": 274515
+  },
+  {
+   "file": "surah-011-part-02.json",
+   "surah": 11,
+   "ayah_from": 44,
+   "ayah_to": 96,
+   "entries": 53,
+   "bytes": 276568
+  },
+  {
+   "file": "surah-011-part-03.json",
+   "surah": 11,
+   "ayah_from": 97,
+   "ayah_to": 123,
+   "entries": 27,
+   "bytes": 165722
+  },
+  {
+   "file": "surah-012-part-01.json",
+   "surah": 12,
+   "ayah_from": 1,
+   "ayah_to": 33,
+   "entries": 33,
+   "bytes": 267309
+  },
+  {
+   "file": "surah-012-part-02.json",
+   "surah": 12,
+   "ayah_from": 34,
+   "ayah_to": 85,
+   "entries": 52,
+   "bytes": 279260
+  },
+  {
+   "file": "surah-012-part-03.json",
+   "surah": 12,
+   "ayah_from": 86,
+   "ayah_to": 111,
+   "entries": 26,
+   "bytes": 212335
+  },
+  {
+   "file": "surah-013-part-01.json",
+   "surah": 13,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 277814
+  },
+  {
+   "file": "surah-013-part-02.json",
+   "surah": 13,
+   "ayah_from": 28,
+   "ayah_to": 43,
+   "entries": 16,
+   "bytes": 175563
+  },
+  {
+   "file": "surah-014-part-01.json",
+   "surah": 14,
+   "ayah_from": 1,
+   "ayah_to": 26,
+   "entries": 26,
+   "bytes": 237401
+  },
+  {
+   "file": "surah-014-part-02.json",
+   "surah": 14,
+   "ayah_from": 27,
+   "ayah_to": 52,
+   "entries": 26,
+   "bytes": 260623
+  },
+  {
+   "file": "surah-015-part-01.json",
+   "surah": 15,
+   "ayah_from": 1,
+   "ayah_to": 43,
+   "entries": 43,
+   "bytes": 270926
+  },
+  {
+   "file": "surah-015-part-02.json",
+   "surah": 15,
+   "ayah_from": 44,
+   "ayah_to": 91,
+   "entries": 48,
+   "bytes": 275043
+  },
+  {
+   "file": "surah-015-part-03.json",
+   "surah": 15,
+   "ayah_from": 92,
+   "ayah_to": 99,
+   "entries": 8,
+   "bytes": 121639
+  },
+  {
+   "file": "surah-016-part-01.json",
+   "surah": 16,
+   "ayah_from": 1,
+   "ayah_to": 54,
+   "entries": 54,
+   "bytes": 277052
+  },
+  {
+   "file": "surah-016-part-02.json",
+   "surah": 16,
+   "ayah_from": 55,
+   "ayah_to": 93,
+   "entries": 39,
+   "bytes": 279242
+  },
+  {
+   "file": "surah-016-part-03.json",
+   "surah": 16,
+   "ayah_from": 94,
+   "ayah_to": 128,
+   "entries": 35,
+   "bytes": 203236
+  },
+  {
+   "file": "surah-017-part-01.json",
+   "surah": 17,
+   "ayah_from": 1,
+   "ayah_to": 36,
+   "entries": 36,
+   "bytes": 277365
+  },
+  {
+   "file": "surah-017-part-02.json",
+   "surah": 17,
+   "ayah_from": 37,
+   "ayah_to": 77,
+   "entries": 41,
+   "bytes": 239322
+  },
+  {
+   "file": "surah-017-part-03.json",
+   "surah": 17,
+   "ayah_from": 78,
+   "ayah_to": 100,
+   "entries": 23,
+   "bytes": 278159
+  },
+  {
+   "file": "surah-017-part-04.json",
+   "surah": 17,
+   "ayah_from": 101,
+   "ayah_to": 111,
+   "entries": 11,
+   "bytes": 95787
+  },
+  {
+   "file": "surah-018-part-01.json",
+   "surah": 18,
+   "ayah_from": 1,
+   "ayah_to": 25,
+   "entries": 25,
+   "bytes": 274969
+  },
+  {
+   "file": "surah-018-part-02.json",
+   "surah": 18,
+   "ayah_from": 26,
+   "ayah_to": 59,
+   "entries": 34,
+   "bytes": 276068
+  },
+  {
+   "file": "surah-018-part-03.json",
+   "surah": 18,
+   "ayah_from": 60,
+   "ayah_to": 64,
+   "entries": 5,
+   "bytes": 236471
+  },
+  {
+   "file": "surah-018-part-04.json",
+   "surah": 18,
+   "ayah_from": 65,
+   "ayah_to": 96,
+   "entries": 32,
+   "bytes": 273927
+  },
+  {
+   "file": "surah-018-part-05.json",
+   "surah": 18,
+   "ayah_from": 97,
+   "ayah_to": 110,
+   "entries": 14,
+   "bytes": 134782
+  },
+  {
+   "file": "surah-019-part-01.json",
+   "surah": 19,
+   "ayah_from": 1,
+   "ayah_to": 24,
+   "entries": 24,
+   "bytes": 279493
+  },
+  {
+   "file": "surah-019-part-02.json",
+   "surah": 19,
+   "ayah_from": 25,
+   "ayah_to": 42,
+   "entries": 18,
+   "bytes": 276101
+  },
+  {
+   "file": "surah-019-part-03.json",
+   "surah": 19,
+   "ayah_from": 43,
+   "ayah_to": 73,
+   "entries": 31,
+   "bytes": 276367
+  },
+  {
+   "file": "surah-019-part-04.json",
+   "surah": 19,
+   "ayah_from": 74,
+   "ayah_to": 98,
+   "entries": 25,
+   "bytes": 246943
+  },
+  {
+   "file": "surah-020-part-01.json",
+   "surah": 20,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 273945
+  },
+  {
+   "file": "surah-020-part-02.json",
+   "surah": 20,
+   "ayah_from": 20,
+   "ayah_to": 34,
+   "entries": 15,
+   "bytes": 262942
+  },
+  {
+   "file": "surah-020-part-03.json",
+   "surah": 20,
+   "ayah_from": 35,
+   "ayah_to": 39,
+   "entries": 5,
+   "bytes": 277696
+  },
+  {
+   "file": "surah-020-part-04.json",
+   "surah": 20,
+   "ayah_from": 40,
+   "ayah_to": 77,
+   "entries": 38,
+   "bytes": 277365
+  },
+  {
+   "file": "surah-020-part-05.json",
+   "surah": 20,
+   "ayah_from": 78,
+   "ayah_to": 115,
+   "entries": 38,
+   "bytes": 269680
+  },
+  {
+   "file": "surah-020-part-06.json",
+   "surah": 20,
+   "ayah_from": 116,
+   "ayah_to": 135,
+   "entries": 20,
+   "bytes": 191587
+  },
+  {
+   "file": "surah-021-part-01.json",
+   "surah": 21,
+   "ayah_from": 1,
+   "ayah_to": 42,
+   "entries": 42,
+   "bytes": 278589
+  },
+  {
+   "file": "surah-021-part-02.json",
+   "surah": 21,
+   "ayah_from": 43,
+   "ayah_to": 78,
+   "entries": 36,
+   "bytes": 265632
+  },
+  {
+   "file": "surah-021-part-03.json",
+   "surah": 21,
+   "ayah_from": 79,
+   "ayah_to": 95,
+   "entries": 17,
+   "bytes": 259799
+  },
+  {
+   "file": "surah-021-part-04.json",
+   "surah": 21,
+   "ayah_from": 96,
+   "ayah_to": 108,
+   "entries": 13,
+   "bytes": 276784
+  },
+  {
+   "file": "surah-021-part-05.json",
+   "surah": 21,
+   "ayah_from": 109,
+   "ayah_to": 112,
+   "entries": 4,
+   "bytes": 19045
+  },
+  {
+   "file": "surah-022-part-01.json",
+   "surah": 22,
+   "ayah_from": 1,
+   "ayah_to": 25,
+   "entries": 25,
+   "bytes": 277677
+  },
+  {
+   "file": "surah-022-part-02.json",
+   "surah": 22,
+   "ayah_from": 26,
+   "ayah_to": 52,
+   "entries": 27,
+   "bytes": 275839
+  },
+  {
+   "file": "surah-022-part-03.json",
+   "surah": 22,
+   "ayah_from": 53,
+   "ayah_to": 78,
+   "entries": 26,
+   "bytes": 188093
+  },
+  {
+   "file": "surah-023-part-01.json",
+   "surah": 23,
+   "ayah_from": 1,
+   "ayah_to": 9,
+   "entries": 9,
+   "bytes": 265069
+  },
+  {
+   "file": "surah-023-part-02.json",
+   "surah": 23,
+   "ayah_from": 10,
+   "ayah_to": 38,
+   "entries": 29,
+   "bytes": 276777
+  },
+  {
+   "file": "surah-023-part-03.json",
+   "surah": 23,
+   "ayah_from": 39,
+   "ayah_to": 70,
+   "entries": 32,
+   "bytes": 269260
+  },
+  {
+   "file": "surah-023-part-04.json",
+   "surah": 23,
+   "ayah_from": 71,
+   "ayah_to": 92,
+   "entries": 22,
+   "bytes": 279744
+  },
+  {
+   "file": "surah-023-part-05.json",
+   "surah": 23,
+   "ayah_from": 93,
+   "ayah_to": 118,
+   "entries": 26,
+   "bytes": 211405
+  },
+  {
+   "file": "surah-024-part-01.json",
+   "surah": 24,
+   "ayah_from": 1,
+   "ayah_to": 11,
+   "entries": 11,
+   "bytes": 278199
+  },
+  {
+   "file": "surah-024-part-02.json",
+   "surah": 24,
+   "ayah_from": 12,
+   "ayah_to": 31,
+   "entries": 20,
+   "bytes": 251228
+  },
+  {
+   "file": "surah-024-part-03.json",
+   "surah": 24,
+   "ayah_from": 32,
+   "ayah_to": 41,
+   "entries": 10,
+   "bytes": 279764
+  },
+  {
+   "file": "surah-024-part-04.json",
+   "surah": 24,
+   "ayah_from": 42,
+   "ayah_to": 64,
+   "entries": 23,
+   "bytes": 210508
+  },
+  {
+   "file": "surah-025-part-01.json",
+   "surah": 25,
+   "ayah_from": 1,
+   "ayah_to": 22,
+   "entries": 22,
+   "bytes": 254275
+  },
+  {
+   "file": "surah-025-part-02.json",
+   "surah": 25,
+   "ayah_from": 23,
+   "ayah_to": 47,
+   "entries": 25,
+   "bytes": 274403
+  },
+  {
+   "file": "surah-025-part-03.json",
+   "surah": 25,
+   "ayah_from": 48,
+   "ayah_to": 68,
+   "entries": 21,
+   "bytes": 268856
+  },
+  {
+   "file": "surah-025-part-04.json",
+   "surah": 25,
+   "ayah_from": 69,
+   "ayah_to": 77,
+   "entries": 9,
+   "bytes": 152179
+  },
+  {
+   "file": "surah-026-part-01.json",
+   "surah": 26,
+   "ayah_from": 1,
+   "ayah_to": 41,
+   "entries": 41,
+   "bytes": 273877
+  },
+  {
+   "file": "surah-026-part-02.json",
+   "surah": 26,
+   "ayah_from": 42,
+   "ayah_to": 73,
+   "entries": 32,
+   "bytes": 279771
+  },
+  {
+   "file": "surah-026-part-03.json",
+   "surah": 26,
+   "ayah_from": 74,
+   "ayah_to": 125,
+   "entries": 52,
+   "bytes": 277784
+  },
+  {
+   "file": "surah-026-part-04.json",
+   "surah": 26,
+   "ayah_from": 126,
+   "ayah_to": 184,
+   "entries": 59,
+   "bytes": 277220
+  },
+  {
+   "file": "surah-026-part-05.json",
+   "surah": 26,
+   "ayah_from": 185,
+   "ayah_to": 213,
+   "entries": 29,
+   "bytes": 244542
+  },
+  {
+   "file": "surah-026-part-06.json",
+   "surah": 26,
+   "ayah_from": 214,
+   "ayah_to": 220,
+   "entries": 7,
+   "bytes": 251413
+  },
+  {
+   "file": "surah-026-part-07.json",
+   "surah": 26,
+   "ayah_from": 221,
+   "ayah_to": 227,
+   "entries": 7,
+   "bytes": 218359
+  },
+  {
+   "file": "surah-027-part-01.json",
+   "surah": 27,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 279191
+  },
+  {
+   "file": "surah-027-part-02.json",
+   "surah": 27,
+   "ayah_from": 28,
+   "ayah_to": 58,
+   "entries": 31,
+   "bytes": 277445
+  },
+  {
+   "file": "surah-027-part-03.json",
+   "surah": 27,
+   "ayah_from": 59,
+   "ayah_to": 93,
+   "entries": 35,
+   "bytes": 226291
+  },
+  {
+   "file": "surah-028-part-01.json",
+   "surah": 28,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 255506
+  },
+  {
+   "file": "surah-028-part-02.json",
+   "surah": 28,
+   "ayah_from": 28,
+   "ayah_to": 54,
+   "entries": 27,
+   "bytes": 270338
+  },
+  {
+   "file": "surah-028-part-03.json",
+   "surah": 28,
+   "ayah_from": 55,
+   "ayah_to": 88,
+   "entries": 34,
+   "bytes": 246816
+  },
+  {
+   "file": "surah-029-part-01.json",
+   "surah": 29,
+   "ayah_from": 1,
+   "ayah_to": 45,
+   "entries": 45,
+   "bytes": 274033
+  },
+  {
+   "file": "surah-029-part-02.json",
+   "surah": 29,
+   "ayah_from": 46,
+   "ayah_to": 69,
+   "entries": 24,
+   "bytes": 189277
+  },
+  {
+   "file": "surah-030-part-01.json",
+   "surah": 30,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 259411
+  },
+  {
+   "file": "surah-030-part-02.json",
+   "surah": 30,
+   "ayah_from": 6,
+   "ayah_to": 35,
+   "entries": 30,
+   "bytes": 277062
+  },
+  {
+   "file": "surah-030-part-03.json",
+   "surah": 30,
+   "ayah_from": 36,
+   "ayah_to": 60,
+   "entries": 25,
+   "bytes": 171614
+  },
+  {
+   "file": "surah-031-part-01.json",
+   "surah": 31,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 277495
+  },
+  {
+   "file": "surah-031-part-02.json",
+   "surah": 31,
+   "ayah_from": 20,
+   "ayah_to": 34,
+   "entries": 15,
+   "bytes": 84414
+  },
+  {
+   "file": "surah-032-part-01.json",
+   "surah": 32,
+   "ayah_from": 1,
+   "ayah_to": 30,
+   "entries": 30,
+   "bytes": 261410
+  },
+  {
+   "file": "surah-033-part-01.json",
+   "surah": 33,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 274170
+  },
+  {
+   "file": "surah-033-part-02.json",
+   "surah": 33,
+   "ayah_from": 28,
+   "ayah_to": 36,
+   "entries": 9,
+   "bytes": 279384
+  },
+  {
+   "file": "surah-033-part-03.json",
+   "surah": 33,
+   "ayah_from": 37,
+   "ayah_to": 53,
+   "entries": 17,
+   "bytes": 271975
+  },
+  {
+   "file": "surah-033-part-04.json",
+   "surah": 33,
+   "ayah_from": 54,
+   "ayah_to": 71,
+   "entries": 18,
+   "bytes": 272136
+  },
+  {
+   "file": "surah-033-part-05.json",
+   "surah": 33,
+   "ayah_from": 72,
+   "ayah_to": 73,
+   "entries": 2,
+   "bytes": 59109
+  },
+  {
+   "file": "surah-034-part-01.json",
+   "surah": 34,
+   "ayah_from": 1,
+   "ayah_to": 22,
+   "entries": 22,
+   "bytes": 262760
+  },
+  {
+   "file": "surah-034-part-02.json",
+   "surah": 34,
+   "ayah_from": 23,
+   "ayah_to": 52,
+   "entries": 30,
+   "bytes": 274762
+  },
+  {
+   "file": "surah-034-part-03.json",
+   "surah": 34,
+   "ayah_from": 53,
+   "ayah_to": 54,
+   "entries": 2,
+   "bytes": 39441
+  },
+  {
+   "file": "surah-035-part-01.json",
+   "surah": 35,
+   "ayah_from": 1,
+   "ayah_to": 35,
+   "entries": 35,
+   "bytes": 258553
+  },
+  {
+   "file": "surah-035-part-02.json",
+   "surah": 35,
+   "ayah_from": 36,
+   "ayah_to": 45,
+   "entries": 10,
+   "bytes": 104141
+  },
+  {
+   "file": "surah-036-part-01.json",
+   "surah": 36,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 267775
+  },
+  {
+   "file": "surah-036-part-02.json",
+   "surah": 36,
+   "ayah_from": 28,
+   "ayah_to": 63,
+   "entries": 36,
+   "bytes": 276528
+  },
+  {
+   "file": "surah-036-part-03.json",
+   "surah": 36,
+   "ayah_from": 64,
+   "ayah_to": 83,
+   "entries": 20,
+   "bytes": 210802
+  },
+  {
+   "file": "surah-037-part-01.json",
+   "surah": 37,
+   "ayah_from": 1,
+   "ayah_to": 37,
+   "entries": 37,
+   "bytes": 277518
+  },
+  {
+   "file": "surah-037-part-02.json",
+   "surah": 37,
+   "ayah_from": 38,
+   "ayah_to": 53,
+   "entries": 16,
+   "bytes": 277521
+  },
+  {
+   "file": "surah-037-part-03.json",
+   "surah": 37,
+   "ayah_from": 54,
+   "ayah_to": 65,
+   "entries": 12,
+   "bytes": 272201
+  },
+  {
+   "file": "surah-037-part-04.json",
+   "surah": 37,
+   "ayah_from": 66,
+   "ayah_to": 98,
+   "entries": 33,
+   "bytes": 257639
+  },
+  {
+   "file": "surah-037-part-05.json",
+   "surah": 37,
+   "ayah_from": 99,
+   "ayah_to": 103,
+   "entries": 5,
+   "bytes": 270635
+  },
+  {
+   "file": "surah-037-part-06.json",
+   "surah": 37,
+   "ayah_from": 104,
+   "ayah_to": 108,
+   "entries": 5,
+   "bytes": 270636
+  },
+  {
+   "file": "surah-037-part-07.json",
+   "surah": 37,
+   "ayah_from": 109,
+   "ayah_to": 117,
+   "entries": 9,
+   "bytes": 279224
+  },
+  {
+   "file": "surah-037-part-08.json",
+   "surah": 37,
+   "ayah_from": 118,
+   "ayah_to": 150,
+   "entries": 33,
+   "bytes": 276064
+  },
+  {
+   "file": "surah-037-part-09.json",
+   "surah": 37,
+   "ayah_from": 151,
+   "ayah_to": 182,
+   "entries": 32,
+   "bytes": 255674
+  },
+  {
+   "file": "surah-038-part-01.json",
+   "surah": 38,
+   "ayah_from": 1,
+   "ayah_to": 22,
+   "entries": 22,
+   "bytes": 273098
+  },
+  {
+   "file": "surah-038-part-02.json",
+   "surah": 38,
+   "ayah_from": 23,
+   "ayah_to": 36,
+   "entries": 14,
+   "bytes": 250499
+  },
+  {
+   "file": "surah-038-part-03.json",
+   "surah": 38,
+   "ayah_from": 37,
+   "ayah_to": 51,
+   "entries": 15,
+   "bytes": 277065
+  },
+  {
+   "file": "surah-038-part-04.json",
+   "surah": 38,
+   "ayah_from": 52,
+   "ayah_to": 88,
+   "entries": 37,
+   "bytes": 236701
+  },
+  {
+   "file": "surah-039-part-01.json",
+   "surah": 39,
+   "ayah_from": 1,
+   "ayah_to": 40,
+   "entries": 40,
+   "bytes": 274971
+  },
+  {
+   "file": "surah-039-part-02.json",
+   "surah": 39,
+   "ayah_from": 41,
+   "ayah_to": 59,
+   "entries": 19,
+   "bytes": 277300
+  },
+  {
+   "file": "surah-039-part-03.json",
+   "surah": 39,
+   "ayah_from": 60,
+   "ayah_to": 75,
+   "entries": 16,
+   "bytes": 171712
+  },
+  {
+   "file": "surah-040-part-01.json",
+   "surah": 40,
+   "ayah_from": 1,
+   "ayah_to": 28,
+   "entries": 28,
+   "bytes": 272298
+  },
+  {
+   "file": "surah-040-part-02.json",
+   "surah": 40,
+   "ayah_from": 29,
+   "ayah_to": 53,
+   "entries": 25,
+   "bytes": 266502
+  },
+  {
+   "file": "surah-040-part-03.json",
+   "surah": 40,
+   "ayah_from": 54,
+   "ayah_to": 85,
+   "entries": 32,
+   "bytes": 192362
+  },
+  {
+   "file": "surah-041-part-01.json",
+   "surah": 41,
+   "ayah_from": 1,
+   "ayah_to": 20,
+   "entries": 20,
+   "bytes": 276518
+  },
+  {
+   "file": "surah-041-part-02.json",
+   "surah": 41,
+   "ayah_from": 21,
+   "ayah_to": 43,
+   "entries": 23,
+   "bytes": 275626
+  },
+  {
+   "file": "surah-041-part-03.json",
+   "surah": 41,
+   "ayah_from": 44,
+   "ayah_to": 54,
+   "entries": 11,
+   "bytes": 59706
+  },
+  {
+   "file": "surah-042-part-01.json",
+   "surah": 42,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 272269
+  },
+  {
+   "file": "surah-042-part-02.json",
+   "surah": 42,
+   "ayah_from": 28,
+   "ayah_to": 53,
+   "entries": 26,
+   "bytes": 203800
+  },
+  {
+   "file": "surah-043-part-01.json",
+   "surah": 43,
+   "ayah_from": 1,
+   "ayah_to": 29,
+   "entries": 29,
+   "bytes": 276455
+  },
+  {
+   "file": "surah-043-part-02.json",
+   "surah": 43,
+   "ayah_from": 30,
+   "ayah_to": 55,
+   "entries": 26,
+   "bytes": 278599
+  },
+  {
+   "file": "surah-043-part-03.json",
+   "surah": 43,
+   "ayah_from": 56,
+   "ayah_to": 68,
+   "entries": 13,
+   "bytes": 272840
+  },
+  {
+   "file": "surah-043-part-04.json",
+   "surah": 43,
+   "ayah_from": 69,
+   "ayah_to": 89,
+   "entries": 21,
+   "bytes": 245461
+  },
+  {
+   "file": "surah-044-part-01.json",
+   "surah": 44,
+   "ayah_from": 1,
+   "ayah_to": 16,
+   "entries": 16,
+   "bytes": 271448
+  },
+  {
+   "file": "surah-044-part-02.json",
+   "surah": 44,
+   "ayah_from": 17,
+   "ayah_to": 26,
+   "entries": 10,
+   "bytes": 268941
+  },
+  {
+   "file": "surah-044-part-03.json",
+   "surah": 44,
+   "ayah_from": 27,
+   "ayah_to": 43,
+   "entries": 17,
+   "bytes": 274827
+  },
+  {
+   "file": "surah-044-part-04.json",
+   "surah": 44,
+   "ayah_from": 44,
+   "ayah_to": 59,
+   "entries": 16,
+   "bytes": 158944
+  },
+  {
+   "file": "surah-045-part-01.json",
+   "surah": 45,
+   "ayah_from": 1,
+   "ayah_to": 37,
+   "entries": 37,
+   "bytes": 205185
+  },
+  {
+   "file": "surah-046-part-01.json",
+   "surah": 46,
+   "ayah_from": 1,
+   "ayah_to": 24,
+   "entries": 24,
+   "bytes": 277918
+  },
+  {
+   "file": "surah-046-part-02.json",
+   "surah": 46,
+   "ayah_from": 25,
+   "ayah_to": 30,
+   "entries": 6,
+   "bytes": 209648
+  },
+  {
+   "file": "surah-046-part-03.json",
+   "surah": 46,
+   "ayah_from": 31,
+   "ayah_to": 35,
+   "entries": 5,
+   "bytes": 205169
+  },
+  {
+   "file": "surah-047-part-01.json",
+   "surah": 47,
+   "ayah_from": 1,
+   "ayah_to": 22,
+   "entries": 22,
+   "bytes": 270950
+  },
+  {
+   "file": "surah-047-part-02.json",
+   "surah": 47,
+   "ayah_from": 23,
+   "ayah_to": 38,
+   "entries": 16,
+   "bytes": 92960
+  },
+  {
+   "file": "surah-048-part-01.json",
+   "surah": 48,
+   "ayah_from": 1,
+   "ayah_to": 21,
+   "entries": 21,
+   "bytes": 271856
+  },
+  {
+   "file": "surah-048-part-02.json",
+   "surah": 48,
+   "ayah_from": 22,
+   "ayah_to": 29,
+   "entries": 8,
+   "bytes": 271655
+  },
+  {
+   "file": "surah-049-part-01.json",
+   "surah": 49,
+   "ayah_from": 1,
+   "ayah_to": 16,
+   "entries": 16,
+   "bytes": 277916
+  },
+  {
+   "file": "surah-049-part-02.json",
+   "surah": 49,
+   "ayah_from": 17,
+   "ayah_to": 18,
+   "entries": 2,
+   "bytes": 25793
+  },
+  {
+   "file": "surah-050-part-01.json",
+   "surah": 50,
+   "ayah_from": 1,
+   "ayah_to": 20,
+   "entries": 20,
+   "bytes": 265863
+  },
+  {
+   "file": "surah-050-part-02.json",
+   "surah": 50,
+   "ayah_from": 21,
+   "ayah_to": 37,
+   "entries": 17,
+   "bytes": 273011
+  },
+  {
+   "file": "surah-050-part-03.json",
+   "surah": 50,
+   "ayah_from": 38,
+   "ayah_to": 45,
+   "entries": 8,
+   "bytes": 79270
+  },
+  {
+   "file": "surah-051-part-01.json",
+   "surah": 51,
+   "ayah_from": 1,
+   "ayah_to": 17,
+   "entries": 17,
+   "bytes": 277350
+  },
+  {
+   "file": "surah-051-part-02.json",
+   "surah": 51,
+   "ayah_from": 18,
+   "ayah_to": 51,
+   "entries": 34,
+   "bytes": 278909
+  },
+  {
+   "file": "surah-051-part-03.json",
+   "surah": 51,
+   "ayah_from": 52,
+   "ayah_to": 60,
+   "entries": 9,
+   "bytes": 69814
+  },
+  {
+   "file": "surah-052-part-01.json",
+   "surah": 52,
+   "ayah_from": 1,
+   "ayah_to": 12,
+   "entries": 12,
+   "bytes": 267172
+  },
+  {
+   "file": "surah-052-part-02.json",
+   "surah": 52,
+   "ayah_from": 13,
+   "ayah_to": 34,
+   "entries": 22,
+   "bytes": 276731
+  },
+  {
+   "file": "surah-052-part-03.json",
+   "surah": 52,
+   "ayah_from": 35,
+   "ayah_to": 49,
+   "entries": 15,
+   "bytes": 159826
+  },
+  {
+   "file": "surah-053-part-01.json",
+   "surah": 53,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 279921
+  },
+  {
+   "file": "surah-053-part-02.json",
+   "surah": 53,
+   "ayah_from": 9,
+   "ayah_to": 12,
+   "entries": 4,
+   "bytes": 244812
+  },
+  {
+   "file": "surah-053-part-03.json",
+   "surah": 53,
+   "ayah_from": 13,
+   "ayah_to": 16,
+   "entries": 4,
+   "bytes": 244813
+  },
+  {
+   "file": "surah-053-part-04.json",
+   "surah": 53,
+   "ayah_from": 17,
+   "ayah_to": 28,
+   "entries": 12,
+   "bytes": 279615
+  },
+  {
+   "file": "surah-053-part-05.json",
+   "surah": 53,
+   "ayah_from": 29,
+   "ayah_to": 54,
+   "entries": 26,
+   "bytes": 274874
+  },
+  {
+   "file": "surah-053-part-06.json",
+   "surah": 53,
+   "ayah_from": 55,
+   "ayah_to": 62,
+   "entries": 8,
+   "bytes": 65080
+  },
+  {
+   "file": "surah-054-part-01.json",
+   "surah": 54,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 278940
+  },
+  {
+   "file": "surah-054-part-02.json",
+   "surah": 54,
+   "ayah_from": 28,
+   "ayah_to": 53,
+   "entries": 26,
+   "bytes": 269285
+  },
+  {
+   "file": "surah-054-part-03.json",
+   "surah": 54,
+   "ayah_from": 54,
+   "ayah_to": 55,
+   "entries": 2,
+   "bytes": 49533
+  },
+  {
+   "file": "surah-055-part-01.json",
+   "surah": 55,
+   "ayah_from": 1,
+   "ayah_to": 15,
+   "entries": 15,
+   "bytes": 275567
+  },
+  {
+   "file": "surah-055-part-02.json",
+   "surah": 55,
+   "ayah_from": 16,
+   "ayah_to": 40,
+   "entries": 25,
+   "bytes": 279705
+  },
+  {
+   "file": "surah-055-part-03.json",
+   "surah": 55,
+   "ayah_from": 41,
+   "ayah_to": 60,
+   "entries": 20,
+   "bytes": 276793
+  },
+  {
+   "file": "surah-055-part-04.json",
+   "surah": 55,
+   "ayah_from": 61,
+   "ayah_to": 72,
+   "entries": 12,
+   "bytes": 277390
+  },
+  {
+   "file": "surah-055-part-05.json",
+   "surah": 55,
+   "ayah_from": 73,
+   "ayah_to": 78,
+   "entries": 6,
+   "bytes": 143347
+  },
+  {
+   "file": "surah-056-part-01.json",
+   "surah": 56,
+   "ayah_from": 1,
+   "ayah_to": 10,
+   "entries": 10,
+   "bytes": 256992
+  },
+  {
+   "file": "surah-056-part-02.json",
+   "surah": 56,
+   "ayah_from": 11,
+   "ayah_to": 17,
+   "entries": 7,
+   "bytes": 272511
+  },
+  {
+   "file": "surah-056-part-03.json",
+   "surah": 56,
+   "ayah_from": 18,
+   "ayah_to": 23,
+   "entries": 6,
+   "bytes": 265333
+  },
+  {
+   "file": "surah-056-part-04.json",
+   "surah": 56,
+   "ayah_from": 24,
+   "ayah_to": 28,
+   "entries": 5,
+   "bytes": 265491
+  },
+  {
+   "file": "surah-056-part-05.json",
+   "surah": 56,
+   "ayah_from": 29,
+   "ayah_to": 32,
+   "entries": 4,
+   "bytes": 265649
+  },
+  {
+   "file": "surah-056-part-06.json",
+   "surah": 56,
+   "ayah_from": 33,
+   "ayah_to": 36,
+   "entries": 4,
+   "bytes": 265649
+  },
+  {
+   "file": "surah-056-part-07.json",
+   "surah": 56,
+   "ayah_from": 37,
+   "ayah_to": 41,
+   "entries": 5,
+   "bytes": 273438
+  },
+  {
+   "file": "surah-056-part-08.json",
+   "surah": 56,
+   "ayah_from": 42,
+   "ayah_to": 70,
+   "entries": 29,
+   "bytes": 278944
+  },
+  {
+   "file": "surah-056-part-09.json",
+   "surah": 56,
+   "ayah_from": 71,
+   "ayah_to": 87,
+   "entries": 17,
+   "bytes": 262415
+  },
+  {
+   "file": "surah-056-part-10.json",
+   "surah": 56,
+   "ayah_from": 88,
+   "ayah_to": 96,
+   "entries": 9,
+   "bytes": 158671
+  },
+  {
+   "file": "surah-057-part-01.json",
+   "surah": 57,
+   "ayah_from": 1,
+   "ayah_to": 13,
+   "entries": 13,
+   "bytes": 270264
+  },
+  {
+   "file": "surah-057-part-02.json",
+   "surah": 57,
+   "ayah_from": 14,
+   "ayah_to": 29,
+   "entries": 16,
+   "bytes": 201125
+  },
+  {
+   "file": "surah-058-part-01.json",
+   "surah": 58,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 270741
+  },
+  {
+   "file": "surah-058-part-02.json",
+   "surah": 58,
+   "ayah_from": 20,
+   "ayah_to": 22,
+   "entries": 3,
+   "bytes": 36970
+  },
+  {
+   "file": "surah-059-part-01.json",
+   "surah": 59,
+   "ayah_from": 1,
+   "ayah_to": 7,
+   "entries": 7,
+   "bytes": 261122
+  },
+  {
+   "file": "surah-059-part-02.json",
+   "surah": 59,
+   "ayah_from": 8,
+   "ayah_to": 23,
+   "entries": 16,
+   "bytes": 274092
+  },
+  {
+   "file": "surah-059-part-03.json",
+   "surah": 59,
+   "ayah_from": 24,
+   "ayah_to": 24,
+   "entries": 1,
+   "bytes": 18286
+  },
+  {
+   "file": "surah-060-part-01.json",
+   "surah": 60,
+   "ayah_from": 1,
+   "ayah_to": 13,
+   "entries": 13,
+   "bytes": 243426
+  },
+  {
+   "file": "surah-061-part-01.json",
+   "surah": 61,
+   "ayah_from": 1,
+   "ayah_to": 14,
+   "entries": 14,
+   "bytes": 176446
+  },
+  {
+   "file": "surah-062-part-01.json",
+   "surah": 62,
+   "ayah_from": 1,
+   "ayah_to": 11,
+   "entries": 11,
+   "bytes": 134214
+  },
+  {
+   "file": "surah-063-part-01.json",
+   "surah": 63,
+   "ayah_from": 1,
+   "ayah_to": 11,
+   "entries": 11,
+   "bytes": 207533
+  },
+  {
+   "file": "surah-064-part-01.json",
+   "surah": 64,
+   "ayah_from": 1,
+   "ayah_to": 18,
+   "entries": 18,
+   "bytes": 130747
+  },
+  {
+   "file": "surah-065-part-01.json",
+   "surah": 65,
+   "ayah_from": 1,
+   "ayah_to": 12,
+   "entries": 12,
+   "bytes": 150412
+  },
+  {
+   "file": "surah-066-part-01.json",
+   "surah": 66,
+   "ayah_from": 1,
+   "ayah_to": 6,
+   "entries": 6,
+   "bytes": 274294
+  },
+  {
+   "file": "surah-066-part-02.json",
+   "surah": 66,
+   "ayah_from": 7,
+   "ayah_to": 12,
+   "entries": 6,
+   "bytes": 86842
+  },
+  {
+   "file": "surah-067-part-01.json",
+   "surah": 67,
+   "ayah_from": 1,
+   "ayah_to": 30,
+   "entries": 30,
+   "bytes": 223888
+  },
+  {
+   "file": "surah-068-part-01.json",
+   "surah": 68,
+   "ayah_from": 1,
+   "ayah_to": 9,
+   "entries": 9,
+   "bytes": 279678
+  },
+  {
+   "file": "surah-068-part-02.json",
+   "surah": 68,
+   "ayah_from": 10,
+   "ayah_to": 26,
+   "entries": 17,
+   "bytes": 279282
+  },
+  {
+   "file": "surah-068-part-03.json",
+   "surah": 68,
+   "ayah_from": 27,
+   "ayah_to": 50,
+   "entries": 24,
+   "bytes": 268145
+  },
+  {
+   "file": "surah-068-part-04.json",
+   "surah": 68,
+   "ayah_from": 51,
+   "ayah_to": 52,
+   "entries": 2,
+   "bytes": 70037
+  },
+  {
+   "file": "surah-069-part-01.json",
+   "surah": 69,
+   "ayah_from": 1,
+   "ayah_to": 20,
+   "entries": 20,
+   "bytes": 275536
+  },
+  {
+   "file": "surah-069-part-02.json",
+   "surah": 69,
+   "ayah_from": 21,
+   "ayah_to": 52,
+   "entries": 32,
+   "bytes": 218357
+  },
+  {
+   "file": "surah-070-part-01.json",
+   "surah": 70,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 272764
+  },
+  {
+   "file": "surah-070-part-02.json",
+   "surah": 70,
+   "ayah_from": 20,
+   "ayah_to": 44,
+   "entries": 25,
+   "bytes": 273147
+  },
+  {
+   "file": "surah-071-part-01.json",
+   "surah": 71,
+   "ayah_from": 1,
+   "ayah_to": 23,
+   "entries": 23,
+   "bytes": 272364
+  },
+  {
+   "file": "surah-071-part-02.json",
+   "surah": 71,
+   "ayah_from": 24,
+   "ayah_to": 28,
+   "entries": 5,
+   "bytes": 40217
+  },
+  {
+   "file": "surah-072-part-01.json",
+   "surah": 72,
+   "ayah_from": 1,
+   "ayah_to": 24,
+   "entries": 24,
+   "bytes": 269810
+  },
+  {
+   "file": "surah-072-part-02.json",
+   "surah": 72,
+   "ayah_from": 25,
+   "ayah_to": 28,
+   "entries": 4,
+   "bytes": 44929
+  },
+  {
+   "file": "surah-073-part-01.json",
+   "surah": 73,
+   "ayah_from": 1,
+   "ayah_to": 7,
+   "entries": 7,
+   "bytes": 254010
+  },
+  {
+   "file": "surah-073-part-02.json",
+   "surah": 73,
+   "ayah_from": 8,
+   "ayah_to": 20,
+   "entries": 13,
+   "bytes": 181910
+  },
+  {
+   "file": "surah-074-part-01.json",
+   "surah": 74,
+   "ayah_from": 1,
+   "ayah_to": 13,
+   "entries": 13,
+   "bytes": 265242
+  },
+  {
+   "file": "surah-074-part-02.json",
+   "surah": 74,
+   "ayah_from": 14,
+   "ayah_to": 26,
+   "entries": 13,
+   "bytes": 277291
+  },
+  {
+   "file": "surah-074-part-03.json",
+   "surah": 74,
+   "ayah_from": 27,
+   "ayah_to": 41,
+   "entries": 15,
+   "bytes": 272966
+  },
+  {
+   "file": "surah-074-part-04.json",
+   "surah": 74,
+   "ayah_from": 42,
+   "ayah_to": 56,
+   "entries": 15,
+   "bytes": 117586
+  },
+  {
+   "file": "surah-075-part-01.json",
+   "surah": 75,
+   "ayah_from": 1,
+   "ayah_to": 16,
+   "entries": 16,
+   "bytes": 275717
+  },
+  {
+   "file": "surah-075-part-02.json",
+   "surah": 75,
+   "ayah_from": 17,
+   "ayah_to": 31,
+   "entries": 15,
+   "bytes": 275740
+  },
+  {
+   "file": "surah-075-part-03.json",
+   "surah": 75,
+   "ayah_from": 32,
+   "ayah_to": 40,
+   "entries": 9,
+   "bytes": 177562
+  },
+  {
+   "file": "surah-076-part-01.json",
+   "surah": 76,
+   "ayah_from": 1,
+   "ayah_to": 17,
+   "entries": 17,
+   "bytes": 268467
+  },
+  {
+   "file": "surah-076-part-02.json",
+   "surah": 76,
+   "ayah_from": 18,
+   "ayah_to": 31,
+   "entries": 14,
+   "bytes": 148746
+  },
+  {
+   "file": "surah-077-part-01.json",
+   "surah": 77,
+   "ayah_from": 1,
+   "ayah_to": 34,
+   "entries": 34,
+   "bytes": 272345
+  },
+  {
+   "file": "surah-077-part-02.json",
+   "surah": 77,
+   "ayah_from": 35,
+   "ayah_to": 50,
+   "entries": 16,
+   "bytes": 96415
+  },
+  {
+   "file": "surah-078-part-01.json",
+   "surah": 78,
+   "ayah_from": 1,
+   "ayah_to": 21,
+   "entries": 21,
+   "bytes": 264371
+  },
+  {
+   "file": "surah-078-part-02.json",
+   "surah": 78,
+   "ayah_from": 22,
+   "ayah_to": 40,
+   "entries": 19,
+   "bytes": 228234
+  },
+  {
+   "file": "surah-079-part-01.json",
+   "surah": 79,
+   "ayah_from": 1,
+   "ayah_to": 27,
+   "entries": 27,
+   "bytes": 277034
+  },
+  {
+   "file": "surah-079-part-02.json",
+   "surah": 79,
+   "ayah_from": 28,
+   "ayah_to": 46,
+   "entries": 19,
+   "bytes": 115503
+  },
+  {
+   "file": "surah-080-part-01.json",
+   "surah": 80,
+   "ayah_from": 1,
+   "ayah_to": 18,
+   "entries": 18,
+   "bytes": 265450
+  },
+  {
+   "file": "surah-080-part-02.json",
+   "surah": 80,
+   "ayah_from": 19,
+   "ayah_to": 35,
+   "entries": 17,
+   "bytes": 278230
+  },
+  {
+   "file": "surah-080-part-03.json",
+   "surah": 80,
+   "ayah_from": 36,
+   "ayah_to": 42,
+   "entries": 7,
+   "bytes": 90700
+  },
+  {
+   "file": "surah-081-part-01.json",
+   "surah": 81,
+   "ayah_from": 1,
+   "ayah_to": 7,
+   "entries": 7,
+   "bytes": 276921
+  },
+  {
+   "file": "surah-081-part-02.json",
+   "surah": 81,
+   "ayah_from": 8,
+   "ayah_to": 14,
+   "entries": 7,
+   "bytes": 276926
+  },
+  {
+   "file": "surah-081-part-03.json",
+   "surah": 81,
+   "ayah_from": 15,
+   "ayah_to": 26,
+   "entries": 12,
+   "bytes": 271549
+  },
+  {
+   "file": "surah-081-part-04.json",
+   "surah": 81,
+   "ayah_from": 27,
+   "ayah_to": 29,
+   "entries": 3,
+   "bytes": 67888
+  },
+  {
+   "file": "surah-082-part-01.json",
+   "surah": 82,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 257428
+  },
+  {
+   "file": "surah-083-part-01.json",
+   "surah": 83,
+   "ayah_from": 1,
+   "ayah_to": 20,
+   "entries": 20,
+   "bytes": 278795
+  },
+  {
+   "file": "surah-083-part-02.json",
+   "surah": 83,
+   "ayah_from": 21,
+   "ayah_to": 36,
+   "entries": 16,
+   "bytes": 105529
+  },
+  {
+   "file": "surah-084-part-01.json",
+   "surah": 84,
+   "ayah_from": 1,
+   "ayah_to": 18,
+   "entries": 18,
+   "bytes": 273298
+  },
+  {
+   "file": "surah-084-part-02.json",
+   "surah": 84,
+   "ayah_from": 19,
+   "ayah_to": 25,
+   "entries": 7,
+   "bytes": 143830
+  },
+  {
+   "file": "surah-085-part-01.json",
+   "surah": 85,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 274596
+  },
+  {
+   "file": "surah-085-part-02.json",
+   "surah": 85,
+   "ayah_from": 6,
+   "ayah_to": 10,
+   "entries": 5,
+   "bytes": 274597
+  },
+  {
+   "file": "surah-085-part-03.json",
+   "surah": 85,
+   "ayah_from": 11,
+   "ayah_to": 22,
+   "entries": 12,
+   "bytes": 112033
+  },
+  {
+   "file": "surah-086-part-01.json",
+   "surah": 86,
+   "ayah_from": 1,
+   "ayah_to": 17,
+   "entries": 17,
+   "bytes": 127711
+  },
+  {
+   "file": "surah-087-part-01.json",
+   "surah": 87,
+   "ayah_from": 1,
+   "ayah_to": 13,
+   "entries": 13,
+   "bytes": 269235
+  },
+  {
+   "file": "surah-087-part-02.json",
+   "surah": 87,
+   "ayah_from": 14,
+   "ayah_to": 19,
+   "entries": 6,
+   "bytes": 75931
+  },
+  {
+   "file": "surah-088-part-01.json",
+   "surah": 88,
+   "ayah_from": 1,
+   "ayah_to": 26,
+   "entries": 26,
+   "bytes": 230282
+  },
+  {
+   "file": "surah-089-part-01.json",
+   "surah": 89,
+   "ayah_from": 1,
+   "ayah_to": 6,
+   "entries": 6,
+   "bytes": 276649
+  },
+  {
+   "file": "surah-089-part-02.json",
+   "surah": 89,
+   "ayah_from": 7,
+   "ayah_to": 12,
+   "entries": 6,
+   "bytes": 276652
+  },
+  {
+   "file": "surah-089-part-03.json",
+   "surah": 89,
+   "ayah_from": 13,
+   "ayah_to": 30,
+   "entries": 18,
+   "bytes": 269301
+  },
+  {
+   "file": "surah-090-part-01.json",
+   "surah": 90,
+   "ayah_from": 1,
+   "ayah_to": 15,
+   "entries": 15,
+   "bytes": 275902
+  },
+  {
+   "file": "surah-090-part-02.json",
+   "surah": 90,
+   "ayah_from": 16,
+   "ayah_to": 20,
+   "entries": 5,
+   "bytes": 107541
+  },
+  {
+   "file": "surah-091-part-01.json",
+   "surah": 91,
+   "ayah_from": 1,
+   "ayah_to": 15,
+   "entries": 15,
+   "bytes": 209467
+  },
+  {
+   "file": "surah-092-part-01.json",
+   "surah": 92,
+   "ayah_from": 1,
+   "ayah_to": 9,
+   "entries": 9,
+   "bytes": 252118
+  },
+  {
+   "file": "surah-092-part-02.json",
+   "surah": 92,
+   "ayah_from": 10,
+   "ayah_to": 21,
+   "entries": 12,
+   "bytes": 154799
+  },
+  {
+   "file": "surah-093-part-01.json",
+   "surah": 93,
+   "ayah_from": 1,
+   "ayah_to": 9,
+   "entries": 9,
+   "bytes": 261676
+  },
+  {
+   "file": "surah-093-part-02.json",
+   "surah": 93,
+   "ayah_from": 10,
+   "ayah_to": 11,
+   "entries": 2,
+   "bytes": 58153
+  },
+  {
+   "file": "surah-094-part-01.json",
+   "surah": 94,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 169001
+  },
+  {
+   "file": "surah-095-part-01.json",
+   "surah": 95,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 72129
+  },
+  {
+   "file": "surah-096-part-01.json",
+   "surah": 96,
+   "ayah_from": 1,
+   "ayah_to": 19,
+   "entries": 19,
+   "bytes": 216845
+  },
+  {
+   "file": "surah-097-part-01.json",
+   "surah": 97,
+   "ayah_from": 1,
+   "ayah_to": 3,
+   "entries": 3,
+   "bytes": 210055
+  },
+  {
+   "file": "surah-097-part-02.json",
+   "surah": 97,
+   "ayah_from": 4,
+   "ayah_to": 5,
+   "entries": 2,
+   "bytes": 140037
+  },
+  {
+   "file": "surah-098-part-01.json",
+   "surah": 98,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 107456
+  },
+  {
+   "file": "surah-099-part-01.json",
+   "surah": 99,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 237585
+  },
+  {
+   "file": "surah-100-part-01.json",
+   "surah": 100,
+   "ayah_from": 1,
+   "ayah_to": 11,
+   "entries": 11,
+   "bytes": 157050
+  },
+  {
+   "file": "surah-101-part-01.json",
+   "surah": 101,
+   "ayah_from": 1,
+   "ayah_to": 11,
+   "entries": 11,
+   "bytes": 143256
+  },
+  {
+   "file": "surah-102-part-01.json",
+   "surah": 102,
+   "ayah_from": 1,
+   "ayah_to": 8,
+   "entries": 8,
+   "bytes": 269729
+  },
+  {
+   "file": "surah-103-part-01.json",
+   "surah": 103,
+   "ayah_from": 1,
+   "ayah_to": 3,
+   "entries": 3,
+   "bytes": 14656
+  },
+  {
+   "file": "surah-104-part-01.json",
+   "surah": 104,
+   "ayah_from": 1,
+   "ayah_to": 9,
+   "entries": 9,
+   "bytes": 57934
+  },
+  {
+   "file": "surah-105-part-01.json",
+   "surah": 105,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 218606
+  },
+  {
+   "file": "surah-106-part-01.json",
+   "surah": 106,
+   "ayah_from": 1,
+   "ayah_to": 4,
+   "entries": 4,
+   "bytes": 37609
+  },
+  {
+   "file": "surah-107-part-01.json",
+   "surah": 107,
+   "ayah_from": 1,
+   "ayah_to": 7,
+   "entries": 7,
+   "bytes": 170885
+  },
+  {
+   "file": "surah-108-part-01.json",
+   "surah": 108,
+   "ayah_from": 1,
+   "ayah_to": 3,
+   "entries": 3,
+   "bytes": 105925
+  },
+  {
+   "file": "surah-109-part-01.json",
+   "surah": 109,
+   "ayah_from": 1,
+   "ayah_to": 6,
+   "entries": 6,
+   "bytes": 93007
+  },
+  {
+   "file": "surah-110-part-01.json",
+   "surah": 110,
+   "ayah_from": 1,
+   "ayah_to": 3,
+   "entries": 3,
+   "bytes": 75751
+  },
+  {
+   "file": "surah-111-part-01.json",
+   "surah": 111,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 91471
+  },
+  {
+   "file": "surah-112-part-01.json",
+   "surah": 112,
+   "ayah_from": 1,
+   "ayah_to": 4,
+   "entries": 4,
+   "bytes": 238925
+  },
+  {
+   "file": "surah-113-part-01.json",
+   "surah": 113,
+   "ayah_from": 1,
+   "ayah_to": 5,
+   "entries": 5,
+   "bytes": 221846
+  },
+  {
+   "file": "surah-114-part-01.json",
+   "surah": 114,
+   "ayah_from": 1,
+   "ayah_to": 6,
+   "entries": 6,
+   "bytes": 78667
+  }
+ ]
+}
